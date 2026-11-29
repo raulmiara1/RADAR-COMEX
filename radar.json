@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-29",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -293,6 +293,80 @@
         "action": "Check technical characteristics and national classification before customs clearance.",
         "risk_reason": "Potential discrepancies in master data and classification."
       }
+    },
+    {
+      "reported_at": "2026-11-29",
+      "country": "Argentina",
+      "theme": "Tarifas",
+      "risk": "Médio",
+      "naladi": "Pendente",
+      "nandina": "Pendente",
+      "verified": false,
+      "history": [],
+      "source": "Argentina.gob.ar / Mercosul",
+      "product_family": "Químicos e aditivos",
+      "id": "ar-ccm-204-2026-38121000",
+      "title": "Redução tarifária para acelerador de vulcanização específico",
+      "date": "2026-11-25",
+      "ncm": [
+        "3812.10.00"
+      ],
+      "hs": "3812.10",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432591/texto",
+      "status": "Diretiva aprovada e publicada; implementação nacional pendente de confirmação",
+      "summary": "Diretiva CCM 204/2026 renova a 155/2025: 2%, 120 toneladas, 365 dias, para mistura em peso de 50% de bis(3-trietoxisililpropil) tetrassulfano e 50% de negro de fumo. Incorporação prevista antes de 29/11/2026; não aplicável antes de 20/11/2026. Anexo corroborado por cópia documental da CIRA.",
+      "action": "Conferir composição, incorporação nacional e saldo de cota antes de aplicar.",
+      "risk_reason": "Oportunidade de redução de custo; aplicação efetiva ainda não confirmada.",
+      "product_name": "Mistura de silano e negro de fumo",
+      "en": {
+        "title": "Tariff reduction for a specific vulcanization accelerator",
+        "status": "Directive approved and published; national implementation unconfirmed",
+        "summary": "CCM Directive 204/2026 renews 155/2025: 2%, 120 tonnes, 365 days, for a mixture by weight of 50% bis(3-triethoxysilylpropyl) tetrasulfide and 50% carbon black. Incorporation required before 29 November 2026; not applicable before 20 November 2026. Annex corroborated by a documentary copy hosted by CIRA.",
+        "action": "Check composition, national implementation and quota balance before applying.",
+        "risk_reason": "Potential cost savings; effective implementation unconfirmed.",
+        "product_family": "Chemicals and additives",
+        "product_name": "Silane and carbon black mixture",
+        "naladi": "Pending",
+        "nandina": "Pending",
+        "history": []
+      }
+    },
+    {
+      "reported_at": "2026-11-29",
+      "country": "Argentina",
+      "theme": "Tarifas",
+      "risk": "Médio",
+      "naladi": "Pendente",
+      "nandina": "Pendente",
+      "verified": false,
+      "history": [],
+      "source": "Argentina.gob.ar / Mercosul",
+      "product_family": "Químicos e aditivos",
+      "id": "ar-ccm-211-2026-29261000",
+      "title": "Redução tarifária para acrilonitrila",
+      "date": "2026-11-26",
+      "ncm": [
+        "2926.10.00"
+      ],
+      "hs": "2926.10",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432621/texto",
+      "status": "Diretiva aprovada e publicada; incorporação nacional a confirmar",
+      "summary": "Diretiva CCM 211/2026 aprova 2% para 600 toneladas durante 365 dias. Incorporação prevista antes de 05/12/2026. Anexo corroborado por cópia documental da CIRA. Impacto indireto em fornecedores de polímeros.",
+      "action": "Verificar incorporação, cota e exposição dos fornecedores antes de estimar economia.",
+      "risk_reason": "Benefício potencial indireto; vigência operacional não confirmada.",
+      "product_name": "Acrilonitrila",
+      "en": {
+        "title": "Tariff reduction for acrylonitrile",
+        "status": "Directive approved and published; national incorporation unconfirmed",
+        "summary": "CCM Directive 211/2026 approves 2% for 600 tonnes for 365 days. Incorporation required before 5 December 2026. Annex corroborated by a documentary copy hosted by CIRA. Indirect impact on polymer suppliers.",
+        "action": "Check incorporation, quota and supplier exposure before estimating savings.",
+        "risk_reason": "Potential indirect benefit; operational validity unconfirmed.",
+        "product_family": "Chemicals and additives",
+        "product_name": "Acrylonitrile",
+        "naladi": "Pending",
+        "nandina": "Pending",
+        "history": []
+      }
     }
   ],
   "runs": [
@@ -311,6 +385,24 @@
       "en": {
         "status": "Partial revalidation and database expansion",
         "notes": "Four historical records revalidated; one older act added for reference. Full coverage of the 12 South American countries was not completed. NALADISA 2022: ALADI, section VII, p. 217. NANDINA and historical NALADI remain pending. Act 978: official decision verified; annex corroborated by secondary sources, direct access unavailable. New priority round: DOF, SENAE, DIAN and MDIC partially consulted; three additional historical records. No specific updates on aramids or molds confirmed. Other countries were not covered in this round."
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "status": "Pesquisa parcial; recuperação de eventos argentinos",
+      "countries_checked": [
+        "Argentina",
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México"
+      ],
+      "new_events": 2,
+      "updated_events": 0,
+      "notes": "Diretivas argentinas confirmadas em portal oficial; detalhes corroborados por cópias CIRA; implementação nacional pendente. Consultas parciais MDIC, SENAE, MINCIT e DOF; sem cobertura integral dos demais países ou famílias. Decisão México-Chile 11 identificada para análise de origem por produto.",
+      "en": {
+        "status": "Partial research; recovery of Argentine events",
+        "notes": "Argentine directives confirmed on official portal; details corroborated by CIRA copies; national implementation pending. Partial MDIC, SENAE, MINCIT and DOF checks; other countries and product families not fully covered. Mexico-Chile Decision 11 identified for product-specific origin analysis."
       }
     }
   ]
