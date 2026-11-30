@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -299,11 +299,16 @@
       "country": "Argentina",
       "theme": "Tarifas",
       "risk": "Médio",
-      "naladi": "Pendente",
-      "nandina": "Pendente",
-      "verified": false,
-      "history": [],
-      "source": "Argentina.gob.ar / Mercosul",
+      "naladi": "NALADISA 2022: 3812.10.00 (ALADI, capítulo 38); NALADI histórica por acordo pendente",
+      "nandina": "3812.10.00 (referência na Decisão 812; versão vigente a confirmar)",
+      "verified": true,
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Texto e imagem oficial do anexo confirmados; incorporação nacional continua pendente."
+        }
+      ],
+      "source": "MERCOSUL / Boletín Oficial da Argentina",
       "product_family": "Químicos e aditivos",
       "id": "ar-ccm-204-2026-38121000",
       "title": "Redução tarifária para acelerador de vulcanização específico",
@@ -313,23 +318,29 @@
       ],
       "hs": "3812.10",
       "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432591/texto",
-      "status": "Diretiva aprovada e publicada; implementação nacional pendente de confirmação",
-      "summary": "Diretiva CCM 204/2026 renova a 155/2025: 2%, 120 toneladas, 365 dias, para mistura em peso de 50% de bis(3-trietoxisililpropil) tetrassulfano e 50% de negro de fumo. Incorporação prevista antes de 29/11/2026; não aplicável antes de 20/11/2026. Anexo corroborado por cópia documental da CIRA.",
-      "action": "Conferir composição, incorporação nacional e saldo de cota antes de aplicar.",
-      "risk_reason": "Oportunidade de redução de custo; aplicação efetiva ainda não confirmada.",
-      "product_name": "Mistura de silano e negro de fumo",
+      "status": "Diretiva publicada em 25/11/2026; incorporação nacional e disponibilidade da cota ainda a confirmar",
+      "summary": "Diretiva 204/26 autoriza renovação de redução a 2% por 365 dias, limite 120 t, exclusivamente para acelerador preparado com 50% de tetrassulfano de bis(3-trietoxissililpropil) e 50% de negro de fumo, em peso. Ato exige incorporação argentina; não comprova tarifa operacional vigente.",
+      "action": "Conferir composição, ato argentino de incorporação e disponibilidade da cota antes de simular benefício.",
+      "risk_reason": "Baixo risco operacional para monitoramento; benefício condicionado à incorporação, especificação e cota.",
+      "product_name": "Acelerador preparado específico",
       "en": {
-        "title": "Tariff reduction for a specific vulcanization accelerator",
-        "status": "Directive approved and published; national implementation unconfirmed",
-        "summary": "CCM Directive 204/2026 renews 155/2025: 2%, 120 tonnes, 365 days, for a mixture by weight of 50% bis(3-triethoxysilylpropyl) tetrasulfide and 50% carbon black. Incorporation required before 29 November 2026; not applicable before 20 November 2026. Annex corroborated by a documentary copy hosted by CIRA.",
-        "action": "Check composition, national implementation and quota balance before applying.",
-        "risk_reason": "Potential cost savings; effective implementation unconfirmed.",
+        "title": "Temporary tariff reduction for a specific vulcanization accelerator",
+        "status": "Directive published Nov 25, 2026; domestic implementation and quota availability remain unconfirmed",
+        "summary": "Directive 204/26 authorizes renewal of a 2% rate for 365 days, limited to 120 tonnes, exclusively for a prepared accelerator consisting of 50% bis(3-triethoxysilylpropyl) tetrasulfide and 50% carbon black by weight. Argentine implementation is required; current operational tariff is not established.",
+        "action": "Check composition, Argentine implementing act and quota availability before calculating any benefit.",
+        "risk_reason": "Low operational monitoring risk; benefit depends on implementation, specifications and quota.",
         "product_family": "Chemicals and additives",
-        "product_name": "Silane and carbon black mixture",
-        "naladi": "Pending",
-        "nandina": "Pending",
-        "history": []
-      }
+        "product_name": "Specific prepared accelerator",
+        "naladi": "NALADISA 2022: 3812.10.00 (ALADI chapter 38); historical NALADI by agreement pending",
+        "nandina": "3812.10.00 (reference in Decision 812; current version to be confirmed)",
+        "history": [
+          {
+            "date": "2026-11-30",
+            "change": "Official text and annex image confirmed; domestic implementation remains pending."
+          }
+        ]
+      },
+      "match_type": "NCM direta; escopo técnico restrito"
     },
     {
       "reported_at": "2026-11-29",
@@ -367,6 +378,159 @@
         "nandina": "Pending",
         "history": []
       }
+    },
+    {
+      "id": "mx-rgce-5804604-mve",
+      "country": "México",
+      "theme": "Legislação",
+      "risk": "Alto",
+      "date": "2026-11-23",
+      "reported_at": "2026-11-30",
+      "title": "Manifestação eletrônica de valor: cronograma por regime",
+      "status": "Terceira alteração RGCE 2026; publicada 23/11, vigência geral 24/11, ressalvadas disposições antecipadas/específicas",
+      "summary": "Cronograma da regra 1.5.1: recinto fiscalizado para elaboração/transformação/reparação 01/11; recinto fiscalizado estratégico 15/11; trânsito 01/12; depósito fiscal 15/12; importação temporária 01/01/2027; definitiva 15/01/2027. Exposição potencial de insumos e equipamentos conforme regime; não é alteração de tarifa.",
+      "action": "Conferir regime, documentação de valoração e transmissão eletrônica antes de cada prazo; validar exceções e regras antecipadas.",
+      "risk_reason": "Alto risco operacional de descumprimento de obrigação documental nas operações abrangidas.",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5804604",
+      "source": "DOF / SAT",
+      "ncm": [
+        "Transversal — conforme regime"
+      ],
+      "hs": "Não aplicável: medida transversal por regime, não por código",
+      "naladi": "Não aplicável: medida transversal por regime, não por código",
+      "nandina": "Não aplicável: medida transversal por regime, não por código",
+      "verified": true,
+      "history": [],
+      "product_family": "Cadeia de suprimentos",
+      "product_name": "Insumos e bens industriais",
+      "match_type": "Transversal; exposição condicionada à operação",
+      "en": {
+        "title": "Electronic customs value declaration: schedule by regime",
+        "status": "Third RGCE 2026 amendment; published Nov 23, generally effective Nov 24, subject to advance/specific provisions",
+        "summary": "Rule 1.5.1 schedule: bonded premises for processing or repair Nov 1; strategic bonded premises Nov 15; transit Dec 1; fiscal warehouse Dec 15; temporary imports Jan 1, 2027; definitive imports Jan 15, 2027. Potential exposure for inputs and equipment depending on regime; no tariff change.",
+        "action": "Check regime, valuation documentation and electronic transmission before each deadline; verify exceptions and advance provisions.",
+        "risk_reason": "High operational risk of documentation non-compliance for covered operations.",
+        "naladi": "Not applicable: cross-cutting regime-based measure, not code-specific",
+        "nandina": "Not applicable: cross-cutting regime-based measure, not code-specific",
+        "product_family": "Supply chain",
+        "product_name": "Industrial inputs and goods"
+      },
+      "tigie": "Não aplicável: medida transversal por regime, não por código",
+      "nico": "Não aplicável: medida transversal por regime, não por código"
+    },
+    {
+      "id": "ec-senae-0084-2026-transfer",
+      "country": "Equador",
+      "theme": "Legislação",
+      "risk": "Médio",
+      "date": "2026-11-24",
+      "reported_at": "2026-11-30",
+      "title": "Admissão temporária: movimentação e garantias de mercadorias",
+      "status": "Resolução SENAE-SENAE-2026-0084-RE de 05/11; boletim 132-2026 de 24/11 informa vigência",
+      "summary": "Reforma disciplina a movimentação de mercadorias sob controle aduaneiro, incluindo regime 21. Permite garantias existentes nas condições do ato; exige registro de transferências a outros locais de produção sem transferência de propriedade. Locais secundários habituais devem ser declarados quando exigido. Aplicação potencial aos insumos da cadeia submetidos ao regime.",
+      "action": "Conferir procedimentos de transferência, garantias, locais autorizados e registros no Ecuapass; verificar mecanismos transitórios de implementação.",
+      "risk_reason": "Médio: rastreabilidade e cumprimento de requisitos de movimentação para operações abrangidas.",
+      "url": "https://www.aduana.gob.ec/gacnorm/data/2026/11/06/14/SENAE-SENAE-2026-0084-RE.pdf",
+      "source": "SENAE",
+      "ncm": [
+        "Transversal — regime 21 e demais operações abrangidas"
+      ],
+      "hs": "Não aplicável: medida transversal por regime, não por código",
+      "naladi": "Não aplicável: medida transversal por regime, não por código",
+      "nandina": "Não aplicável: medida transversal por regime, não por código",
+      "verified": true,
+      "history": [],
+      "product_family": "Cadeia de suprimentos",
+      "product_name": "Insumos e bens industriais",
+      "match_type": "Transversal; exposição condicionada à operação",
+      "en": {
+        "title": "Temporary admission: movement and guarantees for goods",
+        "status": "SENAE Resolution 2026-0084-RE dated Nov 5; bulletin 132-2026 dated Nov 24 confirms effectiveness",
+        "summary": "Reform regulates customs-controlled movements, including regime 21. Existing guarantees may be used under specified conditions; transfers to other production sites without change of ownership must be recorded. Regular secondary sites must be declared when required. Potentially applicable to supply-chain inputs under the regime.",
+        "action": "Check transfer procedures, guarantees, authorized locations and Ecuapass records; verify transitional implementation mechanisms.",
+        "risk_reason": "Medium: traceability and movement requirements for covered operations.",
+        "naladi": "Not applicable: cross-cutting regime-based measure, not code-specific",
+        "nandina": "Not applicable: cross-cutting regime-based measure, not code-specific",
+        "product_family": "Supply chain",
+        "product_name": "Industrial inputs and goods"
+      }
+    },
+    {
+      "id": "br-siscomex-107-2026-duimp",
+      "country": "Brasil",
+      "theme": "Legislação",
+      "risk": "Médio",
+      "date": "2026-11-16",
+      "reported_at": "2026-11-30",
+      "title": "Duimp para empresas com habilitação limitada",
+      "status": "Comunicado Siscomex Importação 107/2026; publicado 16/11",
+      "summary": "Empresas habilitadas na modalidade Limitada já podem registrar Duimp nas operações e condições do cronograma do Novo Processo de Importação. O comunicado informa possibilidade de DI até 01/12/2026 para essas empresas. Abrangência transversal para importações elegíveis, inclusive insumos e máquinas.",
+      "action": "Conferir modalidade de habilitação, cronograma e exceções de desligamento da DI; validar prontidão do cadastro e integrações para as operações elegíveis.",
+      "risk_reason": "Médio: risco operacional de atraso se a modalidade e as condições de registro não forem verificadas.",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-107/",
+      "source": "Siscomex / COANA / SECEX",
+      "ncm": [
+        "Transversal — operações elegíveis"
+      ],
+      "hs": "Não aplicável: medida transversal por regime, não por código",
+      "naladi": "Não aplicável: medida transversal por regime, não por código",
+      "nandina": "Não aplicável: medida transversal por regime, não por código",
+      "verified": true,
+      "history": [],
+      "product_family": "Cadeia de suprimentos",
+      "product_name": "Insumos e bens industriais",
+      "match_type": "Transversal; exposição condicionada à operação",
+      "en": {
+        "title": "DUIMP available to companies with limited authorization",
+        "status": "Siscomex Import Notice 107/2026; published Nov 16",
+        "summary": "Companies with limited authorization may register DUIMP for operations and conditions under the new import process schedule. The notice states DI remains available until Dec 1, 2026 for these companies. Cross-cutting scope for eligible imports, including inputs and machinery.",
+        "action": "Check authorization type, DI shutdown schedule and exceptions; validate product master data and integration readiness for eligible operations.",
+        "risk_reason": "Medium: operational delay risk if authorization and filing conditions are not checked.",
+        "naladi": "Not applicable: cross-cutting regime-based measure, not code-specific",
+        "nandina": "Not applicable: cross-cutting regime-based measure, not code-specific",
+        "product_family": "Supply chain",
+        "product_name": "Industrial inputs and goods"
+      }
+    },
+    {
+      "id": "co-dian-29-2026-buenaventura-resumption",
+      "country": "Colômbia",
+      "theme": "Logística",
+      "risk": "Médio",
+      "date": "2026-11-03",
+      "reported_at": "2026-11-30",
+      "title": "Buenaventura: retomada prevista dos prazos aduaneiros em novembro",
+      "status": "Resolução DIAN 29/2026 de 16/09; art. 2 prevê retomada em 03/11/2026",
+      "summary": "Marco de novembro previsto em ato anterior: suspensão de prazos na jurisdição de Buenaventura até 02/11 inclusive; retomada em 03/11 conforme art. 2. Inclui ingresso, depósito, declarações, trânsito, importações temporárias e zonas francas nas condições do ato. Não comprova retomada física do porto nem ausência de prorrogação posterior.",
+      "action": "Conferir atos posteriores e recálculo de prazos das cargas e admissões temporárias abrangidas; acompanhar o agente aduaneiro local.",
+      "risk_reason": "Médio: possibilidade de perda de prazos em operações sujeitas à suspensão anterior.",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0029_2026.htm",
+      "source": "DIAN",
+      "ncm": [
+        "Transversal — jurisdição de Buenaventura"
+      ],
+      "hs": "Não aplicável: medida transversal por regime, não por código",
+      "naladi": "Não aplicável: medida transversal por regime, não por código",
+      "nandina": "Não aplicável: medida transversal por regime, não por código",
+      "verified": true,
+      "history": [],
+      "product_family": "Cadeia de suprimentos",
+      "product_name": "Insumos e bens industriais",
+      "match_type": "Transversal; exposição condicionada à operação",
+      "en": {
+        "title": "Buenaventura: planned resumption of customs deadlines in November",
+        "status": "DIAN Resolution 29/2026 dated Sep 16; article 2 provides for resumption on Nov 3, 2026",
+        "summary": "November milestone under an earlier act: suspension of deadlines in Buenaventura through Nov 2 inclusive; resumption on Nov 3 under article 2. Covers arrival, storage, declarations, transit, temporary imports and free zones under the act's conditions. Does not establish physical port recovery or rule out subsequent extensions.",
+        "action": "Check later acts and recalculate deadlines for covered shipments and temporary admissions; coordinate with the local customs broker.",
+        "risk_reason": "Medium: risk of missing deadlines for operations subject to the prior suspension.",
+        "naladi": "Not applicable: cross-cutting regime-based measure, not code-specific",
+        "nandina": "Not applicable: cross-cutting regime-based measure, not code-specific",
+        "product_family": "Supply chain",
+        "product_name": "Industrial inputs and goods"
+      },
+      "effective_date": "2026-11-03",
+      "publication_date": "2026-09-16",
+      "date_type": "Marco de vigência previsto; ato anterior ao período"
     }
   ],
   "runs": [
@@ -403,6 +567,26 @@
       "en": {
         "status": "Partial research; recovery of Argentine events",
         "notes": "Argentine directives confirmed on official portal; details corroborated by CIRA copies; national implementation pending. Partial MDIC, SENAE, MINCIT and DOF checks; other countries and product families not fully covered. Mexico-Chile Decision 11 identified for product-specific origin analysis."
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "status": "Revisão mensal extraordinária parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Argentina"
+      ],
+      "new_events": 4,
+      "updated_events": 1,
+      "window_start": "2026-11-01",
+      "window_end": "2026-11-30",
+      "notes": "Revisão extraordinária 01–30/11/2026, pesquisas agrupadas parciais em MDIC/GECEX, Siscomex, SENAE/COMEX, DIAN/MINCIT, DOF/SNICE e portal oficial argentino. 163 NCMs como filtro, sem validação individual integral. Três novas publicações transversais e um marco de vigência colombiano de ato anterior; acelerador 3812.10.00 revalidado. NCM 2926.10.00 (acrilonitrila) fora da lista, mantida somente no histórico. Negro de fumo 2803.00.19 e pneus 4011.10.00 já registrados. Nenhuma novidade específica de moldes/aramidas confirmada nesta busca parcial. Não se confirmou incorporação argentina, versão NANDINA vigente ou extensão posterior dos prazos colombianos; cobertura dos demais países e anexos incompleta.",
+      "en": {
+        "status": "Partial extraordinary monthly review",
+        "notes": "Nov 1–30, 2026 review. Partial grouped searches in official Brazilian, Ecuadorian, Colombian, Mexican and Argentine sources. 163 NCM codes used as filter, not individually verified. Three new cross-cutting publications and one Colombian effective-date milestone under a prior act; accelerator 3812.10.00 revalidated. Acrylonitrile 2926.10.00 outside the list, retained only in history. Carbon black and passenger tires already recorded. No specific mold or aramid updates confirmed in partial search. Argentine implementation, current NANDINA version, later Colombian extensions and full source coverage remain unconfirmed."
       }
     }
   ]
