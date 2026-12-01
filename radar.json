@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -587,6 +587,24 @@
       "en": {
         "status": "Partial extraordinary monthly review",
         "notes": "Nov 1–30, 2026 review. Partial grouped searches in official Brazilian, Ecuadorian, Colombian, Mexican and Argentine sources. 163 NCM codes used as filter, not individually verified. Three new cross-cutting publications and one Colombian effective-date milestone under a prior act; accelerator 3812.10.00 revalidated. Acrylonitrile 2926.10.00 outside the list, retained only in history. Carbon black and passenger tires already recorded. No specific mold or aramid updates confirmed in partial search. Argentine implementation, current NANDINA version, later Colombian extensions and full source coverage remain unconfirmed."
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "status": "Pesquisa incremental parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Argentina"
+      ],
+      "new_events": 0,
+      "updated_events": 0,
+      "notes": "Busca incremental parcial em fontes indexadas de Brasil, Equador, Colômbia e México, sem novos atos pertinentes confirmados. Diretiva argentina 211/2026 relida em fonte oficial: publicação 26/11 e incorporação exigida antes de 05/12; tabela em imagem não validada, NCM fora da lista, registro histórico preservado. Não houve validação individual dos 163 códigos nem cobertura dos demais oito países sul-americanos; anexos, deliberações GECEX e famílias específicas não examinados integralmente. Zero novos impactos confirmados nesta rodada, não prova de ausência de medidas.",
+      "en": {
+        "status": "Partial incremental research",
+        "notes": "Partial incremental search of indexed Brazilian, Ecuadorian, Colombian and Mexican official sources; no relevant new acts confirmed. Argentine Directive 211/2026 reread in official source: published Nov 26, incorporation required before Dec 5; image table not validated, code outside scope, historical record preserved. No individual validation of all 163 codes or coverage of the other eight South American countries; annexes, GECEX deliberations and specific families not fully examined. Zero new confirmed impacts, not evidence of absence."
       }
     }
   ]
