@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -663,6 +663,32 @@
       "en": {
         "status": "Partial supplementary rerun",
         "notes": "Partial incremental search of indexed Brazilian, Ecuadorian, Colombian and Mexican official sources; no relevant new acts confirmed. Argentine Directive 211/2026 reread in official source: published Nov 26, incorporation required before Dec 5; image table not validated, code outside scope, historical record preserved. No individual validation of all 163 codes or coverage of the other eight South American countries; annexes, GECEX deliberations and specific families not fully examined. Zero new confirmed impacts, not evidence of absence.\nGrouped searches attempted in all 13 markets; useful official results in nine. Recovered Brazilian Ex 022, NCM 8477.80.90, official annex pending. Paraguay RG 60/2026 application deadline Dec 4, exposure not established. Individual code and full annex coverage incomplete. No fully confirmed new tariff impact."
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "status": "Pesquisa e auditoria parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Argentina",
+        "Chile",
+        "Peru",
+        "Paraguai",
+        "Uruguai",
+        "Bolívia",
+        "Venezuela",
+        "Guiana",
+        "Suriname"
+      ],
+      "new_events": 0,
+      "updated_events": 0,
+      "notes": "02/12: índices MDIC GECEX consultados; atos 977–982 e 984–987 identificados, 983 pendente. DOU 979, página 15, confirma publicação 13/11 e vigência sete dias depois; anexo específico Ex 022 não acessível no DOU integral, permanece verified:false. Diretiva argentina 211 relida, incorporação exigida antes de 05/12, tabela não validada. Buscas agrupadas nos 13 mercados, resultados oficiais úteis Brasil, Argentina, Colômbia, Peru, Uruguai e Guiana; demais inconclusivos. Sem novo impacto confirmado; auditoria de anexos e 163 códigos incompleta. Checkpoints não avançados. Pages JSON inacessível na consulta.",
+      "en": {
+        "status": "Partial research and audit",
+        "notes": "Official MDIC indexes reviewed; acts 977–982 and 984–987 identified, 983 pending. Official gazette page confirms Resolution 979 publication Nov 13 and effective date seven days later; specific Ex 022 annex not accessible, remains unverified. Argentine Directive 211 reread, incorporation due before Dec 5, table not validated. Grouped searches in 13 markets, useful official results in Brazil, Argentina, Colombia, Peru, Uruguay and Guyana; others inconclusive. No new confirmed impact. Annex and individual code audit incomplete; checkpoints not advanced. Pages JSON inaccessible."
       }
     }
   ]
