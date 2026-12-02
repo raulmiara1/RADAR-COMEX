@@ -531,6 +531,56 @@
       "effective_date": "2026-11-03",
       "publication_date": "2026-09-16",
       "date_type": "Marco de vigência previsto; ato anterior ao período"
+    },
+    {
+      "id": "br-gecex-979-2026-84778090-ex022",
+      "country": "Brasil",
+      "theme": "Ex-tarifário",
+      "risk": "Baixo",
+      "date": "2026-11-13",
+      "reported_at": "2026-12-01",
+      "ncm": [
+        "8477.80.90"
+      ],
+      "hs": "8477.80; versão não confirmada no ato",
+      "source": "DOU / GECEX; descrição recuperada em reprodução normativa",
+      "url": "https://concordia.itamaraty.gov.br/ApiConcordia/Documento/download/55813",
+      "verified": false,
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Registro recuperado na revisão complementar de novembro.",
+          "en": {
+            "change": "Record recovered in supplementary November review."
+          }
+        }
+      ],
+      "title": "Ex-tarifário para misturador interno de compostos para pneus",
+      "status": "Vigência indicada de 20/11/2026 a 31/10/2028; linha do anexo oficial pendente",
+      "summary": "Resolução 979/2026, Anexo II, Ex 022: misturador interno de 550 L e motor de 2.500 kW para compostos de pneus. Correspondência exata de NCM na reprodução normativa; anexo oficial e alíquota pendentes.",
+      "action": "Conferir anexo oficial, alíquota e especificação integral antes de aplicar benefício.",
+      "risk_reason": "Oportunidade de redução de custo condicionada à adequação técnica.",
+      "product_family": "Bens de capital",
+      "product_name": "Misturador interno de borracha",
+      "naladi": "Pendente",
+      "nandina": "Não aplicável à medida brasileira",
+      "en": {
+        "title": "Ex-tariff for internal tire compound mixer",
+        "status": "Indicated validity November 20, 2026 to October 31, 2028; official annex row pending",
+        "summary": "Resolution 979/2026, Annex II, Ex 022: 550 L internal mixer with 2,500 kW motor for tire compounds. Exact NCM match in reproduced legislation; official annex and rate pending.",
+        "action": "Check official annex, rate and full specifications before claiming benefit.",
+        "risk_reason": "Potential cost saving conditional on technical eligibility.",
+        "product_family": "Capital goods",
+        "product_name": "Internal rubber mixer",
+        "naladi": "Pending",
+        "nandina": "Not applicable to Brazilian measure",
+        "history": [
+          {
+            "date": "2026-12-01",
+            "change": "Record recovered in supplementary November review."
+          }
+        ]
+      }
     }
   ],
   "runs": [
@@ -591,20 +641,28 @@
     },
     {
       "date": "2026-12-01",
-      "status": "Pesquisa incremental parcial",
+      "status": "Reexecução complementar parcial",
       "countries_checked": [
         "Brasil",
         "Equador",
         "Colômbia",
         "México",
-        "Argentina"
+        "Argentina",
+        "Chile",
+        "Peru",
+        "Paraguai",
+        "Uruguai",
+        "Bolívia",
+        "Venezuela",
+        "Guiana",
+        "Suriname"
       ],
-      "new_events": 0,
+      "new_events": 1,
       "updated_events": 0,
-      "notes": "Busca incremental parcial em fontes indexadas de Brasil, Equador, Colômbia e México, sem novos atos pertinentes confirmados. Diretiva argentina 211/2026 relida em fonte oficial: publicação 26/11 e incorporação exigida antes de 05/12; tabela em imagem não validada, NCM fora da lista, registro histórico preservado. Não houve validação individual dos 163 códigos nem cobertura dos demais oito países sul-americanos; anexos, deliberações GECEX e famílias específicas não examinados integralmente. Zero novos impactos confirmados nesta rodada, não prova de ausência de medidas.",
+      "notes": "Busca incremental parcial em fontes indexadas de Brasil, Equador, Colômbia e México, sem novos atos pertinentes confirmados. Diretiva argentina 211/2026 relida em fonte oficial: publicação 26/11 e incorporação exigida antes de 05/12; tabela em imagem não validada, NCM fora da lista, registro histórico preservado. Não houve validação individual dos 163 códigos nem cobertura dos demais oito países sul-americanos; anexos, deliberações GECEX e famílias específicas não examinados integralmente. Zero novos impactos confirmados nesta rodada, não prova de ausência de medidas.\nReexecução complementar: 13 mercados pesquisados por consultas agrupadas, com resultados oficiais úteis para Brasil, Equador, México, Argentina, Peru, Paraguai, Uruguai, Bolívia e Guiana; Colômbia, Chile, Venezuela e Suriname sem novos atos pertinentes validados. Recuperado Ex 022 da Resolução 979/2026, NCM 8477.80.90, anexo oficial pendente. Paraguai RG 60/2026: prazo 04/12 para operadores afetados por indisponibilidade bancária; exposição não demonstrada, não registrado como evento. Cobertura parcial, sem exame individual integral das NCMs. Zero novos impactos tarifários integralmente confirmados.",
       "en": {
-        "status": "Partial incremental research",
-        "notes": "Partial incremental search of indexed Brazilian, Ecuadorian, Colombian and Mexican official sources; no relevant new acts confirmed. Argentine Directive 211/2026 reread in official source: published Nov 26, incorporation required before Dec 5; image table not validated, code outside scope, historical record preserved. No individual validation of all 163 codes or coverage of the other eight South American countries; annexes, GECEX deliberations and specific families not fully examined. Zero new confirmed impacts, not evidence of absence."
+        "status": "Partial supplementary rerun",
+        "notes": "Partial incremental search of indexed Brazilian, Ecuadorian, Colombian and Mexican official sources; no relevant new acts confirmed. Argentine Directive 211/2026 reread in official source: published Nov 26, incorporation required before Dec 5; image table not validated, code outside scope, historical record preserved. No individual validation of all 163 codes or coverage of the other eight South American countries; annexes, GECEX deliberations and specific families not fully examined. Zero new confirmed impacts, not evidence of absence.\nGrouped searches attempted in all 13 markets; useful official results in nine. Recovered Brazilian Ex 022, NCM 8477.80.90, official annex pending. Paraguay RG 60/2026 application deadline Dec 4, exposure not established. Individual code and full annex coverage incomplete. No fully confirmed new tariff impact."
       }
     }
   ]
