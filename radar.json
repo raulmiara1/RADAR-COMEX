@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -689,6 +689,21 @@
       "en": {
         "status": "Partial research and audit",
         "notes": "Official MDIC indexes reviewed; acts 977–982 and 984–987 identified, 983 pending. Official gazette page confirms Resolution 979 publication Nov 13 and effective date seven days later; specific Ex 022 annex not accessible, remains unverified. Argentine Directive 211 reread, incorporation due before Dec 5, table not validated. Grouped searches in 13 markets, useful official results in Brazil, Argentina, Colombia, Peru, Uruguay and Guyana; others inconclusive. No new confirmed impact. Annex and individual code audit incomplete; checkpoints not advanced. Pages JSON inaccessible."
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Argentina"
+      ],
+      "new_events": 0,
+      "updated_events": 0,
+      "notes": "03/12: pesquisa parcial em índices MDIC e Siscomex; lacuna GECEX 983 resolvida (dióxido de titânio rutilo, manutenção de antidumping, sem vínculo demonstrado). Calendário Siscomex: última consulta pública 11/12 e primeira 08/01/2027; CP42 prazo 08/12, catálogos não cruzados. Orientação oficial sobre desligamento DI/DSI em 10/12 merece checagem operacional, sem confirmação de mudança nova no intervalo. Argentina CCM 204 relida, incorporação nacional não confirmada. Buscas por Equador, Colômbia e México sem resultados úteis retornados; demais oito países não examinados nesta rodada. Ex 022 e CCM 211 não revalidados integralmente. Zero novos impactos confirmados, auditoria e 163 códigos incompletos; checkpoints mantidos.",
+      "en": {
+        "status": "Partial research",
+        "notes": "MDIC and Siscomex indexes reviewed; GECEX 983 gap resolved (rutile titanium dioxide, antidumping maintained, no established link). Public consultation calendar: last Dec 11, first Jan 8 2027; CP42 deadline Dec 8, catalogs not matched. DI/DSI shutdown guidance for Dec 10 warrants operational review, no new change confirmed. Argentine CCM 204 reread, national implementation unconfirmed. Searches for Ecuador, Colombia and Mexico returned no useful results; other eight countries not examined. Ex 022 and CCM 211 not fully revalidated. No new confirmed impacts; annex and code audit incomplete; checkpoints unchanged."
       }
     }
   ]
