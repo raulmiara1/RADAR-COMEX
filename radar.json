@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -704,6 +704,21 @@
       "en": {
         "status": "Partial research",
         "notes": "MDIC and Siscomex indexes reviewed; GECEX 983 gap resolved (rutile titanium dioxide, antidumping maintained, no established link). Public consultation calendar: last Dec 11, first Jan 8 2027; CP42 deadline Dec 8, catalogs not matched. DI/DSI shutdown guidance for Dec 10 warrants operational review, no new change confirmed. Argentine CCM 204 reread, national implementation unconfirmed. Searches for Ecuador, Colombia and Mexico returned no useful results; other eight countries not examined. Ex 022 and CCM 211 not fully revalidated. No new confirmed impacts; annex and code audit incomplete; checkpoints unchanged."
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Argentina"
+      ],
+      "new_events": 0,
+      "updated_events": 0,
+      "notes": "04/12: índices oficiais MDIC/GECEX e Siscomex e diretivas argentinas 204/211 consultados. Siscomex CP45 de 27/11, contestação até 29/12; resultados CP40 atualizados 02/12, anexos não cruzados. CCT rodoviário/Duimp previsto desde 01/12 em comunicado de setembro, implementação não confirmada. Sem novo impacto confirmado. Buscas agrupadas nos demais mercados sem documentos úteis retornados; cobertura efetiva parcial Brasil e Argentina. Ex 022 e tabela CCM 211 pendentes; auditoria e 163 códigos incompletos, checkpoints mantidos.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Official Brazilian indexes and Argentine directives reviewed. Public consultation 45 dated Nov 27, objections due Dec 29; consultation 40 results updated Dec 2, annex matching pending. Road CCT/Duimp scheduled from Dec 1 in September notice, implementation unconfirmed. No new confirmed impact. Other market searches yielded no useful documents; effective coverage limited to Brazil and Argentina. Ex 022 and CCM 211 table pending; audit and code coverage incomplete, checkpoints unchanged."
       }
     }
   ]
