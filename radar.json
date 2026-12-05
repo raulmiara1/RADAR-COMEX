@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -719,6 +719,22 @@
       "en": {
         "status": "Partial research",
         "notes": "Official Brazilian indexes and Argentine directives reviewed. Public consultation 45 dated Nov 27, objections due Dec 29; consultation 40 results updated Dec 2, annex matching pending. Road CCT/Duimp scheduled from Dec 1 in September notice, implementation unconfirmed. No new confirmed impact. Other market searches yielded no useful documents; effective coverage limited to Brazil and Argentina. Ex 022 and CCM 211 table pending; audit and code coverage incomplete, checkpoints unchanged."
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Colômbia",
+        "Argentina"
+      ],
+      "new_events": 0,
+      "updated_events": 0,
+      "notes": "05/12: índices MDIC/GECEX consultados (977–987, incluindo retificação 978); anexos não cruzados integralmente. DIAN comunicados 147 de 01/12 (passageiros, sem nexo industrial demonstrado) e piloto de orientação de 27/11, sem mudança tarifária. Argentina CCM 211 relida: prazo de incorporação anterior a 05/12, tabela e incorporação não confirmadas; fora da base vinculante. Equador e México buscas inconclusivas; demais oito mercados não examinados. Ex 022 pendente. Zero novos impactos confirmados; checkpoints mantidos.",
+      "en": {
+        "status": "Partial research",
+        "notes": "MDIC/GECEX indexes reviewed (977–987, including correction to 978); annexes not fully matched. DIAN notice 147 of Dec 1 concerns passengers, with no established industrial link; Nov 27 guidance pilot does not change tariffs. Argentine CCM 211 reread: incorporation deadline before Dec 5, table and implementation unconfirmed; outside binding list. Ecuador and Mexico searches inconclusive; eight other markets not examined. Ex 022 pending. No new confirmed impacts; checkpoints unchanged."
       }
     }
   ]
