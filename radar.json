@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -581,6 +581,43 @@
           }
         ]
       }
+    },
+    {
+      "id": "br-secex-553-2026-origem-nao-preferencial",
+      "title": "Novos procedimentos de verificação de origem não preferencial",
+      "country": "Brasil",
+      "theme": "Origem não preferencial",
+      "risk": "Médio",
+      "date": "2026-12-03",
+      "reported_at": "2026-12-06",
+      "status": "Em vigor desde 03/12/2026; processos anteriores seguem regras anteriores",
+      "ncm": [
+        "4011.10.00"
+      ],
+      "hs": "4011.10 (referência indicativa; ato transversal)",
+      "naladi": "Não aplicável ao procedimento",
+      "nandina": "Não aplicável",
+      "source": "SECEX / Siscomex",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-110",
+      "summary": "Portaria 553/2026 altera prazos de revisão e denúncia para 12 meses, presunção de ciência eletrônica para sete dias e prorrogação do procedimento de 150 dias por até 60 dias. NCM indicativa de exposição, não lista legal; sem alteração tarifária direta.",
+      "action": "Atualizar e monitorar e-mail cadastrado na RFB; manter evidências de fabricação e origem dos fornecedores de pneus e demais produtos sujeitos a defesa comercial.",
+      "risk_reason": "Médio: risco de perda de prazo e eventual cobrança de defesa comercial se origem declarada não for comprovada.",
+      "verified": true,
+      "product_family": "Transversal",
+      "product_name": "Pneus e outros produtos importados sujeitos a verificação",
+      "history": [],
+      "en": {
+        "title": "New non-preferential origin verification procedures",
+        "status": "Effective December 3, 2026; earlier proceedings follow previous rules",
+        "summary": "Ordinance 553/2026 changes review and repeat complaint waiting periods to 12 months, presumed electronic notice to seven days, and permits an extension of up to 60 days to the 150-day proceeding. NCM indicates potential exposure, not a statutory list; no direct tariff change.",
+        "action": "Update and monitor the email registered with the tax authority; retain manufacturing and origin evidence for tire suppliers and other goods subject to trade remedies.",
+        "risk_reason": "Medium: missed deadlines and possible trade remedy duties if declared origin is not substantiated.",
+        "product_family": "Cross-cutting",
+        "product_name": "Tires and other imported goods subject to verification",
+        "naladi": "Not applicable to the procedure",
+        "nandina": "Not applicable",
+        "history": []
+      }
     }
   ],
   "runs": [
@@ -735,6 +772,20 @@
       "en": {
         "status": "Partial research",
         "notes": "MDIC/GECEX indexes reviewed (977–987, including correction to 978); annexes not fully matched. DIAN notice 147 of Dec 1 concerns passengers, with no established industrial link; Nov 27 guidance pilot does not change tariffs. Argentine CCM 211 reread: incorporation deadline before Dec 5, table and implementation unconfirmed; outside binding list. Ecuador and Mexico searches inconclusive; eight other markets not examined. Ex 022 pending. No new confirmed impacts; checkpoints unchanged."
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil"
+      ],
+      "new_events": 1,
+      "updated_events": 0,
+      "notes": "Siscomex índice e comunicados 110/111 de 04/12; Portaria 553 publicada 03/12, novo evento transversal. CP46 de 04/12 e resultados CP41 de 03/12; catálogos não cruzados, prazo CP46 apresenta ano inconsistente. Buscas externas sem documentos úteis nesta rodada. Ex 022 e CCM 211 não revalidados; auditoria e 163 códigos incompletos; checkpoints não avançados.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Siscomex index and notices 110/111 dated Dec 4; Ordinance 553 published Dec 3, new cross-cutting event. Consultation 46 dated Dec 4 and consultation 41 results dated Dec 3; catalogs not matched, consultation 46 deadline has inconsistent year. External searches yielded no useful documents. Ex 022 and CCM 211 not revalidated; audit and code coverage incomplete; checkpoints unchanged."
       }
     }
   ]
