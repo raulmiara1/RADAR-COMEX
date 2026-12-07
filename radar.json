@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -786,6 +786,20 @@
       "en": {
         "status": "Partial research",
         "notes": "Siscomex index and notices 110/111 dated Dec 4; Ordinance 553 published Dec 3, new cross-cutting event. Consultation 46 dated Dec 4 and consultation 41 results dated Dec 3; catalogs not matched, consultation 46 deadline has inconsistent year. External searches yielded no useful documents. Ex 022 and CCM 211 not revalidated; audit and code coverage incomplete; checkpoints unchanged."
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil"
+      ],
+      "new_events": 0,
+      "updated_events": 0,
+      "notes": "Índice oficial GECEX 977–987 e retificação 978 consultados; publicação 979 em 13/11 confirmada no índice, acesso ao documento falhou. Ex 022, alíquota e vigência não confirmados. Buscas SENAE, DIAN, DOF e Argentina sem documentos úteis retornados. Demais mercados não examinados. Nenhum impacto novo confirmado; anexos e auditoria incompletos, checkpoints não avançados.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Official GECEX index 977–987 and correction to 978 reviewed; publication of 979 on Nov 13 confirmed in index, document access failed. Ex 022, rate and effective date unconfirmed. SENAE, DIAN, DOF and Argentina searches yielded no useful documents. Other markets not examined. No new confirmed impact; annexes and audit incomplete, checkpoints unchanged."
       }
     }
   ]
