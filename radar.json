@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -618,6 +618,88 @@
         "nandina": "Not applicable",
         "history": []
       }
+    },
+    {
+      "id": "br-secex-120-2026-pneus-agricolas",
+      "title": "Encerramento de investigação antidumping de pneus agrícolas da Índia",
+      "status": "Encerrada sem medida",
+      "summary": "Circular SECEX 120, publicada em 03/12/2026, encerra investigação de pneus agrícolas diagonais da Índia sem aplicação de medida. Dois códigos da lista coincidem; escopo limitado ao produto investigado.",
+      "action": "Conferir descrição e origem antes de revisar provisões; não estender a outros pneus.",
+      "risk": "Baixo",
+      "risk_reason": "Não cria direito antidumping nesta investigação.",
+      "en": {
+        "title": "Indian agricultural tire anti-dumping investigation closed",
+        "status": "Closed without measure",
+        "summary": "SECEX Circular 120, published December 3, closes the investigation into Indian bias agricultural tires without imposing a measure. Two monitored codes match; scope is limited to the investigated product.",
+        "action": "Check description and origin before reviewing provisions; do not extend to other tires.",
+        "risk_reason": "No anti-dumping duty is imposed in this investigation.",
+        "product_family": "Finished tires",
+        "product_name": "Agricultural tires",
+        "naladi": "Pending",
+        "nandina": "Not applicable to this act",
+        "history": []
+      },
+      "country": "Brasil",
+      "theme": "Defesa comercial",
+      "date": "2026-12-03",
+      "reported_at": "2026-12-08",
+      "ncm": [
+        "4011.80.90",
+        "4011.90.90"
+      ],
+      "hs": [
+        "4011.80",
+        "4011.90"
+      ],
+      "naladi": "Pendente",
+      "nandina": "Não aplicável ao ato",
+      "source": "MDIC/DECOM — índice oficial",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-e-interesse-publico/publicacoes-do-decom-no-diario-oficial-da-uniao/publicacoes-do-decom-em-2026",
+      "verified": false,
+      "product_family": "Pneus acabados",
+      "product_name": "Pneus agrícolas",
+      "history": []
+    },
+    {
+      "id": "br-secex-121-2026-pneus-agricolas",
+      "title": "Redeterminação de antidumping de pneus agrícolas da China",
+      "status": "Procedimento iniciado; alteração de direito não confirmada",
+      "summary": "Circular SECEX 121, publicada em 03/12/2026, inicia redeterminação do direito da Resolução GECEX 452/2023 sobre pneus agrícolas chineses.",
+      "action": "Monitorar processo e manter tratamento vigente até ato modificador.",
+      "risk": "Médio",
+      "risk_reason": "Possível alteração futura do custo de importação.",
+      "en": {
+        "title": "Redetermination of anti-dumping duty on Chinese agricultural tires",
+        "status": "Proceeding initiated; duty change not confirmed",
+        "summary": "SECEX Circular 121, published December 3, initiates redetermination of the duty under GECEX Resolution 452/2023 on Chinese agricultural tires.",
+        "action": "Monitor proceedings and retain existing treatment until an amending act.",
+        "risk_reason": "Potential future import cost change.",
+        "product_family": "Finished tires",
+        "product_name": "Agricultural tires",
+        "naladi": "Pending",
+        "nandina": "Not applicable to this act",
+        "history": []
+      },
+      "country": "Brasil",
+      "theme": "Defesa comercial",
+      "date": "2026-12-03",
+      "reported_at": "2026-12-08",
+      "ncm": [
+        "4011.80.90",
+        "4011.90.90"
+      ],
+      "hs": [
+        "4011.80",
+        "4011.90"
+      ],
+      "naladi": "Pendente",
+      "nandina": "Não aplicável ao ato",
+      "source": "MDIC/DECOM — índice oficial",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-e-interesse-publico/publicacoes-do-decom-no-diario-oficial-da-uniao/publicacoes-do-decom-em-2026",
+      "verified": false,
+      "product_family": "Pneus acabados",
+      "product_name": "Pneus agrícolas",
+      "history": []
     }
   ],
   "runs": [
@@ -800,6 +882,20 @@
       "en": {
         "status": "Partial research",
         "notes": "Official GECEX index 977–987 and correction to 978 reviewed; publication of 979 on Nov 13 confirmed in index, document access failed. Ex 022, rate and effective date unconfirmed. SENAE, DIAN, DOF and Argentina searches yielded no useful documents. Other markets not examined. No new confirmed impact; annexes and audit incomplete, checkpoints unchanged."
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil"
+      ],
+      "new_events": 2,
+      "updated_events": 0,
+      "notes": "Índice DECOM confirma Circulares 120/121 de 03/12; dois códigos coincidentes, íntegra dos atos pendente, registros não verificados. Siscomex 111: cadastro de depositário desde 07/12; release Canoas anunciada, implantação efetiva não confirmada. Buscas Equador, Colômbia, México e Argentina sem documentos úteis. Demais oito mercados não examinados. Ex 022 e CCM 211 pendentes. Auditoria e anexos incompletos; checkpoints mantidos.",
+      "en": {
+        "status": "Partial research",
+        "notes": "DECOM index confirms Circulars 120/121 of Dec 3; two matching codes, full acts pending, records unverified. Siscomex 111: depositary registration from Dec 7; Canoas release announced, actual deployment unconfirmed. Ecuador, Colombia, Mexico and Argentina searches yielded no useful documents. Eight other markets not examined. Ex 022 and CCM 211 pending. Audit and annexes incomplete; checkpoints unchanged."
       }
     }
   ]
