@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -896,6 +896,23 @@
       "en": {
         "status": "Partial research",
         "notes": "DECOM index confirms Circulars 120/121 of Dec 3; two matching codes, full acts pending, records unverified. Siscomex 111: depositary registration from Dec 7; Canoas release announced, actual deployment unconfirmed. Ecuador, Colombia, Mexico and Argentina searches yielded no useful documents. Eight other markets not examined. Ex 022 and CCM 211 pending. Audit and annexes incomplete; checkpoints unchanged."
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Bolívia",
+        "Paraguai",
+        "México"
+      ],
+      "new_events": 0,
+      "updated_events": 0,
+      "notes": "Consulta parcial: Brasil (cronograma DI/DSI, índice DECOM, página DOU GECEX 979), Bolívia (índice circulares 290–293 e íntegra 291, restrita a material aeronáutico), Paraguai (índice de operadores sem ato novo datado confirmado), México (decreto antigo, fora da janela). Argentina: URL CCM 211 inacessível. Demais buscas sem documentação útil. Circulares SECEX 120/121 reconfirmadas no índice, íntegra pendente. Sem novos impactos confirmados; anexos e cruzamento integral pendentes, checkpoints preservados.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Partial review: Brazil (DI/DSI schedule, DECOM index, GECEX 979 gazette page), Bolivia (circulars 290–293 index and full circular 291, limited to aviation materials), Paraguay (operator index, no confirmed dated new act), Mexico (older decree outside window). Argentina CCM 211 URL inaccessible. Other searches yielded no useful documents. SECEX circulars 120/121 reconfirmed in index, full texts pending. No confirmed new impacts; annexes and full code matching pending, checkpoints unchanged."
       }
     }
   ]
