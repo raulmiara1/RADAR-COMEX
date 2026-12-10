@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -700,6 +700,42 @@
       "product_family": "Pneus acabados",
       "product_name": "Pneus agrícolas",
       "history": []
+    },
+    {
+      "id": "ec-senae-135-2026-intercom-cod",
+      "title": "Equador: consulta digital de certificados de origem da CAN",
+      "country": "Equador",
+      "theme": "Origem",
+      "risk": "Médio",
+      "date": "2026-12-09",
+      "reported_at": "2026-12-10",
+      "status": "Disponibilidade anunciada para 10/12/2026 ao meio-dia; implantação não testada",
+      "ncm": [],
+      "hs": "Não aplicável — medida transversal",
+      "naladi": "Não aplicável",
+      "nandina": "Sem alteração de nomenclatura",
+      "source": "SENAE — Boletim 135-2026",
+      "url": "https://www.aduana.gob.ec/gaceta-boletin/implementacion-de-mejoras-en-la-consulta-de-verificacion-de-certificados-de-origen-para-visualizacion-del-cod-de-intercom/",
+      "summary": "Consulta de certificados digitais recebidos via INTERCOM, inicialmente da Bolívia e Colômbia. Peru consta como opção, mas não está habilitado segundo o boletim. Exposição potencial de importações industriais que utilizem preferência CAN; não altera alíquotas.",
+      "action": "Testar consulta após meio-dia, conferir COD de fornecedores colombianos e bolivianos e preservar evidência de origem.",
+      "risk_reason": "Falhas na comprovação de origem podem atrasar despacho ou comprometer preferência.",
+      "verified": true,
+      "history": [],
+      "product_family": "Transversal — origem",
+      "product_name": "Mercadorias industriais com origem preferencial CAN",
+      "link_type": "transversal",
+      "en": {
+        "title": "Ecuador: digital verification of Andean origin certificates",
+        "status": "Availability announced for December 10 at noon; deployment not tested",
+        "summary": "Verification of digital certificates received through INTERCOM, initially from Bolivia and Colombia. Peru is listed but not enabled according to the bulletin. Potential exposure for industrial imports claiming CAN preferences; no tariff change.",
+        "action": "Test verification after noon, check Colombian and Bolivian suppliers' certificates and retain origin evidence.",
+        "risk_reason": "Origin evidence failures may delay clearance or jeopardize preferences.",
+        "history": [],
+        "product_family": "Cross-cutting — origin",
+        "product_name": "Industrial goods claiming CAN origin preferences",
+        "naladi": "Not applicable",
+        "nandina": "No nomenclature change"
+      }
     }
   ],
   "runs": [
@@ -913,6 +949,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Partial review: Brazil (DI/DSI schedule, DECOM index, GECEX 979 gazette page), Bolivia (circulars 290–293 index and full circular 291, limited to aviation materials), Paraguay (operator index, no confirmed dated new act), Mexico (older decree outside window). Argentina CCM 211 URL inaccessible. Other searches yielded no useful documents. SECEX circulars 120/121 reconfirmed in index, full texts pending. No confirmed new impacts; annexes and full code matching pending, checkpoints unchanged."
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Bolívia"
+      ],
+      "new_events": 1,
+      "updated_events": 0,
+      "notes": "SENAE 135 confirmado, medida transversal; 134 benefício elétrico sem nexo comprovado. Siscomex cronograma DI/DSI reconfirmado; DECOM 120/121 índice, íntegra pendente. DIAN e DOF retornaram material anterior; Bolívia índice 291–293. Outros oito mercados sem documentação útil. Ex 022 e CCM 211 pendentes; sem cruzamento integral ou avanço de checkpoints.",
+      "en": {
+        "status": "Partial research",
+        "notes": "SENAE 135 confirmed, cross-cutting measure; 134 electricity benefit without established link. DI/DSI schedule reconfirmed; DECOM 120/121 index, full texts pending. DIAN and DOF returned older material; Bolivia index 291–293. Other eight markets yielded no useful documents. Ex 022 and CCM 211 pending; no complete code matching or checkpoint advancement."
       }
     }
   ]
