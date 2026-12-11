@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -736,6 +736,76 @@
         "naladi": "Not applicable",
         "nandina": "No nomenclature change"
       }
+    },
+    {
+      "id": "ec-senae-136-2026",
+      "title": "Entrada em vigor: despacho com pagamento garantido",
+      "country": "Equador",
+      "theme": "Procedimentos aduaneiros",
+      "risk": "Médio",
+      "date": "2026-12-10",
+      "reported_at": "2026-12-11",
+      "status": "Vigência anunciada; íntegra pendente",
+      "ncm": [],
+      "hs": "Não aplicável",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "SENAE Boletim 136-2026",
+      "url": "https://www.aduana.gob.ec/gaceta-boletin/entrada-en-vigencia-de-la-resolucion-nro-senae-senae-2026-0083-re-manual-general-que-regula-el-procedimiento-para-acceder-al-beneficio-del-despacho-con-pago-garantizado/",
+      "summary": "Boletim de 10/12 comunica a resolução 0083-RE publicada em 19/11 no Registro Oficial 413; condições e data exata de vigência não conferidas na íntegra.",
+      "action": "Avaliar elegibilidade e garantias antes de alterar fluxo de pagamento.",
+      "risk_reason": "Exposição transversal de importações industriais, sem alteração tarifária confirmada.",
+      "verified": false,
+      "history": [],
+      "product_family": "Transversal",
+      "product_name": "Importações industriais",
+      "en": {
+        "title": "Entry into force: clearance with guaranteed payment",
+        "status": "Entry into force announced; full text pending",
+        "summary": "The 10 December bulletin announces resolution 0083-RE published on 19 November in Official Register 413; full conditions and exact effective date not checked.",
+        "action": "Assess eligibility and guarantees before changing payment workflow.",
+        "risk_reason": "Cross-cutting exposure of industrial imports; no confirmed tariff change.",
+        "history": [],
+        "product_family": "Cross-cutting",
+        "product_name": "Industrial imports",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
+    },
+    {
+      "id": "ec-senae-137-2026",
+      "title": "Consulta pública sobre inspeção física de importações",
+      "country": "Equador",
+      "theme": "Procedimentos aduaneiros",
+      "risk": "Médio",
+      "date": "2026-12-10",
+      "reported_at": "2026-12-11",
+      "status": "Consulta pública, não norma definitiva",
+      "ncm": [],
+      "hs": "Não aplicável",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "SENAE Boletim 137-2026",
+      "url": "https://www.aduana.gob.ec/gaceta-boletin/socializacion-del-proyecto-de-procedimiento-documentado-pd-00012-2026-senae-mee-2-02-004-v8-manual-especifico-para-la-modalidad-de-despacho-con-canal-de-aforo-fisico-intrusivo-de-importacion/",
+      "summary": "Consulta de 10 a 16/12 sobre manual de inspeção física intrusiva; cabeçalho e corpo divergem quanto ao número do projeto.",
+      "action": "Revisar projeto com despachante e enviar comentários até 16/12 se pertinente.",
+      "risk_reason": "Exposição transversal de importações industriais, sem alteração tarifária confirmada.",
+      "verified": true,
+      "history": [],
+      "product_family": "Transversal",
+      "product_name": "Importações industriais",
+      "en": {
+        "title": "Public consultation on physical import inspections",
+        "status": "Public consultation, not final rule",
+        "summary": "Consultation from 10 to 16 December on intrusive physical inspection manual; header and body differ on project number.",
+        "action": "Review draft with customs broker and submit comments by 16 December if relevant.",
+        "risk_reason": "Cross-cutting exposure of industrial imports; no confirmed tariff change.",
+        "history": [],
+        "product_family": "Cross-cutting",
+        "product_name": "Industrial imports",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
     }
   ],
   "runs": [
@@ -967,6 +1037,24 @@
       "en": {
         "status": "Partial research",
         "notes": "SENAE 135 confirmed, cross-cutting measure; 134 electricity benefit without established link. DI/DSI schedule reconfirmed; DECOM 120/121 index, full texts pending. DIAN and DOF returned older material; Bolivia index 291–293. Other eight markets yielded no useful documents. Ex 022 and CCM 211 pending; no complete code matching or checkpoint advancement."
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Argentina"
+      ],
+      "new_events": 2,
+      "updated_events": 0,
+      "notes": "Consulta parcial: Brasil índices GECEX/DECOM e página DOU 979; Equador boletins 136/137; Colômbia DIAN material anterior; México busca DOF; Argentina CCM 211 texto sem tabela legível. Outros oito mercados sem documentação útil. Sem cruzamento integral de códigos ou avanço de checkpoints. Dois alertas transversais, um com íntegra pendente.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Partial review: Brazil GECEX/DECOM indexes and gazette page 979; Ecuador bulletins 136/137; Colombia older DIAN material; Mexico DOF search; Argentina CCM 211 text without readable table. Eight other markets without useful documents. No full code matching or checkpoint advancement. Two cross-cutting alerts, one pending full text."
       }
     }
   ]
