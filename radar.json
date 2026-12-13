@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-13",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -806,6 +806,42 @@
         "naladi": "Not applicable",
         "nandina": "Not applicable"
       }
+    },
+    {
+      "id": "br-siscomex-113-2026",
+      "title": "Desligamento de DI e DSI para novos registros",
+      "country": "Brasil",
+      "theme": "Regimes aduaneiros",
+      "risk": "Alto",
+      "date": "2026-12-10",
+      "reported_at": "2026-12-13",
+      "status": "Comunicado oficial: novos registros vedados desde 11/12/2026",
+      "ncm": [],
+      "hs": "Transversal",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "Siscomex / Receita Federal",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-113",
+      "summary": "Comunicado 113 confirma a vedação de novos registros DI/DSI a partir de 11/12 e retirada da Visão Integrada. Abrange operações de importação industrial independentemente da NCM.",
+      "action": "Validar integração Duimp, LPCO e vinculação de dossiês de operações legadas; alinhar despachantes.",
+      "risk_reason": "Risco de bloqueio de novos registros e atrasos operacionais.",
+      "verified": true,
+      "history": [],
+      "product_family": "Transversal",
+      "product_name": "Importações industriais",
+      "match_type": "Transversal",
+      "en": {
+        "title": "DI and DSI shutdown for new registrations",
+        "status": "Official notice: new registrations barred from Dec 11, 2026",
+        "summary": "Notice 113 confirms that new DI/DSI registrations are barred from Dec 11 and the integrated view is being removed. Applies to industrial imports regardless of tariff code.",
+        "action": "Validate Duimp and LPCO integration and legacy document dossier linking; coordinate customs brokers.",
+        "risk_reason": "Risk of blocked registrations and operational delays.",
+        "history": [],
+        "product_family": "Cross-cutting",
+        "product_name": "Industrial imports",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
     }
   ],
   "runs": [
@@ -1055,6 +1091,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Partial review: Brazil GECEX/DECOM indexes and gazette page 979; Ecuador bulletins 136/137; Colombia older DIAN material; Mexico DOF search; Argentina CCM 211 text without readable table. Eight other markets without useful documents. No full code matching or checkpoint advancement. Two cross-cutting alerts, one pending full text."
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Peru",
+        "Paraguai",
+        "Suriname"
+      ],
+      "new_events": 1,
+      "updated_events": 0,
+      "notes": "Consulta parcial Brasil (Siscomex 112/113, DECOM 120/121, índice GECEX e CP47), Equador (136/137 já registrados), Peru (notificações SUNAT), Paraguai (RG60 anterior), Suriname (índice oficial antigo). Demais buscas sem documentos úteis. Um alerta transversal novo; duas circulares agrícolas reconfirmadas em páginas oficiais, íntegra pendente. CP47 anexos não cruzados. Ex022 e diretivas argentinas sem nova validação. Sem novos impactos tarifários específicos confirmados; auditoria e 163 códigos incompletos; checkpoints preservados. Pages JSON inacessível.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Partial review of Brazil (Siscomex 112/113, DECOM 120/121, GECEX index and consultation 47), Ecuador (136/137 already recorded), Peru (SUNAT notices), Paraguay (older RG60), Suriname (older official index). Other searches yielded no useful documents. One new cross-cutting alert; two agricultural tire circulars reconfirmed on official pages, full texts pending. Consultation 47 annexes not matched. Ex022 and Argentine directives not revalidated. No new confirmed specific tariff impacts; audit and 163-code coverage incomplete; checkpoints unchanged. Pages JSON inaccessible."
       }
     }
   ]
