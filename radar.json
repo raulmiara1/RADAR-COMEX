@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1109,6 +1109,21 @@
       "en": {
         "status": "Partial research",
         "notes": "Partial review of Brazil (Siscomex 112/113, DECOM 120/121, GECEX index and consultation 47), Ecuador (136/137 already recorded), Peru (SUNAT notices), Paraguay (older RG60), Suriname (older official index). Other searches yielded no useful documents. One new cross-cutting alert; two agricultural tire circulars reconfirmed on official pages, full texts pending. Consultation 47 annexes not matched. Ex022 and Argentine directives not revalidated. No new confirmed specific tariff impacts; audit and 163-code coverage incomplete; checkpoints unchanged. Pages JSON inaccessible."
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Colômbia"
+      ],
+      "new_events": 0,
+      "updated_events": 0,
+      "notes": "Siscomex: cotas atualizadas em 08/12 sem vínculo direto identificado nos códigos siderúrgicos exibidos; CP47 de 11/12 já examinada parcialmente, anexos pendentes; MDIC planilha TEC atualizada em 10/12 não cruzada. DIAN retornou atos anteriores. Buscas nos demais mercados sem documentação útil nesta rodada. Sem validação dos registros pendentes, auditoria GECEX ou cruzamento integral; checkpoints não avançados.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Siscomex: quotas updated December 8, no direct match identified among displayed steel codes; December 11 consultation 47 previously partially reviewed, annexes pending; MDIC tariff spreadsheet updated December 10 not matched. DIAN returned older acts. Searches in other markets yielded no useful documentation in this run. Pending records, GECEX audit and full code matching not validated; checkpoints unchanged."
       }
     }
   ]
