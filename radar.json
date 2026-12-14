@@ -842,6 +842,58 @@
         "naladi": "Not applicable",
         "nandina": "Not applicable"
       }
+    },
+    {
+      "id": "us-ustr-301-mexico-structural-capacity-2026-12-11",
+      "title": "EUA–México: determinação Section 301 sobre capacidade industrial",
+      "country": "Estados Unidos",
+      "affected_countries": [
+        "Estados Unidos",
+        "México"
+      ],
+      "theme": "Geopolítica",
+      "risk": "Médio",
+      "date": "2026-12-11",
+      "reported_at": "2026-12-14",
+      "status": "Determinação anunciada; eventual ação comercial será proposta posteriormente",
+      "ncm": [
+        "Transversal — exposição potencial nas operações industriais México–EUA; sem lista de códigos"
+      ],
+      "hs": "Não aplicável a uma determinação sem lista de produtos",
+      "naladi": "Não aplicável; sem lista de produtos",
+      "nandina": "Não aplicável; sem lista de produtos",
+      "htsus": "Nenhum código específico identificado na determinação",
+      "tigie": "Nenhum código específico identificado na determinação",
+      "source": "USTR — comunicado e aviso de determinação em pré-publicação",
+      "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+      "summary": "Em 11/12/2026 o USTR anunciou determinação de que as práticas mexicanas examinadas na investigação de capacidade e produção industriais são passíveis de ação sob Section 301(b). O aviso de determinação, seção V, remete eventual ação comercial a procedimentos posteriores. O texto menciona setores automotivo, elétrico e metais e programas de insumos para exportação; exposição potencial de operações da cadeia de pneus México–EUA, sem nova tarifa nem incidência específica confirmada.",
+      "action": "Acompanhar proposta de ação e respectivos anexos HTSUS; mapear exportações mexicanas aos EUA, regime e origem antes de estimar custos. Não alterar alíquotas com base nesta determinação.",
+      "risk_reason": "Médio: risco prospectivo para fluxos industriais integrados, ainda sem alíquota, produtos abrangidos ou data de início de eventual medida.",
+      "verified": true,
+      "verification_scope": "Comunicado e determinação confirmados; impacto em produtos e publicação definitiva no Federal Register pendentes; relatório integral inacessível.",
+      "match_type": "Transversal; exposição potencial, não incidência confirmada",
+      "product_family": "Cadeia de suprimentos",
+      "product_name": "Insumos e bens industriais em fluxos México–EUA",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf",
+          "location": "p. 4 e seção V, pp. 15–16 (versão de pré-publicação)",
+          "note": "Determinação e etapas posteriores; relatório incorporado por referência não acessível."
+        }
+      ],
+      "en": {
+        "title": "US–Mexico: Section 301 determination on industrial capacity",
+        "status": "Determination announced; potential trade action to be proposed later",
+        "summary": "On December 11, 2026, USTR announced its determination that the Mexican practices examined in the industrial capacity and production investigation are actionable under Section 301(b). Section V of the determination notice leaves potential trade action to subsequent proceedings. The text refers to automotive, electrical and metals sectors and export-input programs. Potential exposure for Mexico–US tire supply-chain operations; no new tariff or product-specific incidence confirmed.",
+        "action": "Monitor the proposed action and HTSUS annexes; map Mexican exports to the US, customs regimes and origin before estimating costs. Do not change tariff rates based on this determination.",
+        "risk_reason": "Medium: prospective risk for integrated industrial flows, with no confirmed rates, product coverage or start date for any future measure.",
+        "product_family": "Supply chain",
+        "product_name": "Industrial inputs and goods in Mexico–US flows",
+        "history": [],
+        "naladi": "Not applicable; no product list",
+        "nandina": "Not applicable; no product list"
+      }
     }
   ],
   "runs": [
@@ -1113,18 +1165,23 @@
     },
     {
       "date": "2026-12-14",
-      "status": "Pesquisa parcial",
+      "status": "Pesquisa parcial — reexecução V4",
       "countries_checked": [
         "Brasil",
-        "Colômbia"
+        "Colômbia",
+        "Equador",
+        "México",
+        "Estados Unidos"
       ],
-      "new_events": 0,
+      "new_events": 1,
       "updated_events": 0,
-      "notes": "Siscomex: cotas atualizadas em 08/12 sem vínculo direto identificado nos códigos siderúrgicos exibidos; CP47 de 11/12 já examinada parcialmente, anexos pendentes; MDIC planilha TEC atualizada em 10/12 não cruzada. DIAN retornou atos anteriores. Buscas nos demais mercados sem documentação útil nesta rodada. Sem validação dos registros pendentes, auditoria GECEX ou cruzamento integral; checkpoints não avançados.",
+      "notes": "Siscomex: cotas atualizadas em 08/12 sem vínculo direto identificado nos códigos siderúrgicos exibidos; CP47 de 11/12 já examinada parcialmente, anexos pendentes; MDIC planilha TEC atualizada em 10/12 não cruzada. DIAN retornou atos anteriores. Buscas nos demais mercados sem documentação útil nesta rodada. Sem validação dos registros pendentes, auditoria GECEX ou cruzamento integral; checkpoints não avançados.\nReexecução V4 (quatro papéis sequenciais, sem subagentes autônomos): consultas parciais GECEX/SECEX/Siscomex, SENAE/COMEX, DIAN, SIDOF, USTR, Treasury/OFAC e Commerce via Federal Register. Novo alerta USTR Section 301 México de 11/12: comunicado e aviso em pré-publicação conferidos, p.4 e seção V; sem nova tarifa, lista de produtos ou incidência confirmada; relatório integral bloqueado e busca alternativa sem íntegra. Portaria SECEX 555 de 04/12 localizada no índice oficial e DOU 07/12 p.15, corpo sem texto legível; consolidação localizada, pendente de conferência dos dispositivos. México: marco 15/12 depósito fiscal da manifestação de valor já consta no histórico, não duplicado. Equador boletim 137 já registrado. DIAN 29 anterior. Commerce: continuação AD pregos, fora da lista. OFAC: sem nexo específico demonstrado. Planejamento 815 pares; sem cobertura integral, sem avanço de checkpoints. Gmail: boletim da manhã já enviado, sem duplicação. Mantidos registros históricos dos demais países.",
       "en": {
-        "status": "Partial research",
-        "notes": "Siscomex: quotas updated December 8, no direct match identified among displayed steel codes; December 11 consultation 47 previously partially reviewed, annexes pending; MDIC tariff spreadsheet updated December 10 not matched. DIAN returned older acts. Searches in other markets yielded no useful documentation in this run. Pending records, GECEX audit and full code matching not validated; checkpoints unchanged."
-      }
+        "status": "Partial research — V4 rerun",
+        "notes": "Siscomex: quotas updated December 8, no direct match identified among displayed steel codes; December 11 consultation 47 previously partially reviewed, annexes pending; MDIC tariff spreadsheet updated December 10 not matched. DIAN returned older acts. Searches in other markets yielded no useful documentation in this run. Pending records, GECEX audit and full code matching not validated; checkpoints unchanged.\nV4 rerun (four sequential roles, no autonomous subagents): partial review of GECEX/SECEX/Siscomex, SENAE/COMEX, DIAN, SIDOF, USTR, Treasury/OFAC and Commerce via Federal Register. New USTR Section 301 Mexico alert dated Dec 11: release and prepublication determination checked, p. 4 and section V; no new tariff, product list or confirmed incidence; full report inaccessible, alternative search unsuccessful. SECEX Ordinance 555 dated Dec 4 located in official index and gazette Dec 7 p.15, body not readable; consolidated text located, provisions pending review. Mexico Dec 15 customs warehousing value declaration milestone already recorded. Ecuador bulletin 137 already recorded; DIAN 29 older. Commerce steel nails AD continuation outside scope; OFAC specific nexus not established. 815 pairs planned, coverage incomplete, checkpoints unchanged. Morning email already sent, no duplicate. Historical records preserved."
+      },
+      "architecture": "v4-four-sequential-roles",
+      "planned_pairs": 815
     }
   ]
 }
