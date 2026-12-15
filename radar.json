@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -660,32 +660,51 @@
       "risk": "Médio",
       "date": "2026-12-10",
       "reported_at": "2026-12-11",
-      "status": "Vigência anunciada; íntegra pendente",
+      "status": "Íntegra validada; data do Registro Oficial pendente",
       "ncm": [],
       "hs": "Não aplicável",
       "naladi": "Não aplicável",
       "nandina": "Não aplicável",
       "source": "SENAE Boletim 136-2026",
       "url": "https://www.aduana.gob.ec/gaceta-boletin/entrada-en-vigencia-de-la-resolucion-nro-senae-senae-2026-0083-re-manual-general-que-regula-el-procedimiento-para-acceder-al-beneficio-del-despacho-con-pago-garantizado/",
-      "summary": "Boletim de 10/12 comunica a resolução 0083-RE publicada em 19/11 no Registro Oficial 413; condições e data exata de vigência não conferidas na íntegra.",
-      "action": "Avaliar elegibilidade e garantias antes de alterar fluxo de pagamento.",
+      "summary": "A resolução 0083-RE de 05/11 estabelece despacho com pagamento garantido para importação a consumo. Arts. 4 e 7: média de valor aduaneiro superior a USD 300 mil nos três últimos anos fiscais e garantia de 120% dos tributos mensais projetados. Art. 9: autorização de pagamento no último dia útil do mês seguinte. Vigência na publicação no Registro Oficial; courier e operador postal a partir de 01/02/2028. Data exata da publicação ainda pendente de conferência independente.",
+      "action": "Conferir elegibilidade, garantia e calendário de pagamentos com a equipe local antes de alterar o fluxo.",
       "risk_reason": "Exposição transversal de importações industriais, sem alteração tarifária confirmada.",
       "verified": false,
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Íntegra localizada: arts. 2–11 e disposição final primeira confirmam condições e vigência na publicação oficial; data do Registro Oficial ainda não conferida independentemente.",
+          "en": {
+            "change": "Full text located: articles 2–11 and first final provision confirm conditions and effectiveness upon official publication; Official Register date not independently checked."
+          }
+        }
+      ],
       "product_family": "Transversal",
       "product_name": "Importações industriais",
       "en": {
         "title": "Entry into force: clearance with guaranteed payment",
-        "status": "Entry into force announced; full text pending",
-        "summary": "The 10 December bulletin announces resolution 0083-RE published on 19 November in Official Register 413; full conditions and exact effective date not checked.",
-        "action": "Assess eligibility and guarantees before changing payment workflow.",
+        "status": "Full text verified; Official Register date pending",
+        "summary": "Resolution 0083-RE of November 5 sets guaranteed-payment clearance for imports for consumption. Articles 4 and 7 require average customs value above USD 300,000 over the last three fiscal years and a guarantee of 120% of projected monthly duties and taxes. Article 9 provides payment authorization on the last business day of the following month. Effective upon Official Register publication; courier and postal operator provisions apply from February 1, 2028. Exact publication date awaits independent confirmation.",
+        "action": "Check eligibility, guarantee and payment calendar with the local team before changing workflows.",
         "risk_reason": "Cross-cutting exposure of industrial imports; no confirmed tariff change.",
-        "history": [],
+        "history": [
+          {
+            "date": "2026-12-15",
+            "change": "Full text located: articles 2–11 and first final provision confirm conditions and effectiveness upon official publication; Official Register date not independently checked."
+          }
+        ],
         "product_family": "Cross-cutting",
         "product_name": "Industrial imports",
         "naladi": "Not applicable",
         "nandina": "Not applicable"
-      }
+      },
+      "evidence": [
+        {
+          "url": "https://www.aduana.gob.ec/gacnorm/data/2026/11/06/13/SENAE-SENAE-2026-0083-RE.pdf",
+          "location": "Arts. 2–11, disposição final primeira, pp. 5–9"
+        }
+      ]
     },
     {
       "id": "ec-senae-137-2026",
@@ -1362,6 +1381,24 @@
       "architecture": "v4-four-sequential-roles",
       "planned_pairs": 652,
       "us_coverage": "partial — instruments and CBP sources reviewed selectively"
+    },
+    {
+      "date": "2026-12-15",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 0,
+      "updated_events": 1,
+      "notes": "V4.2, quatro papéis sequenciais. Busca dirigida nos cinco mercados, 08–15/12; Brasil Siscomex/RFB, Equador SENAE íntegra 0083-RE, México DOF índice e RGCE anterior, Colômbia busca DIAN sem documento útil, EUA CSMS 70373554 (prazo de brokers, candidato histórico), Federal Register sem novo ato útil. Uma revisão documental Equador, verified:false mantido por data oficial pendente. Sem novos eventos aprovados. 652 pares planejados, não examinados integralmente; snapshot utilizado, Excel não conferido. GECEX novembro e demais pendências não resolvidos. Checkpoints não avançados. Pages inacessível.",
+      "en": {
+        "status": "Partial research",
+        "notes": "V4.2, four sequential roles. Targeted searches in five markets, Dec 8–15; Brazil Siscomex/RFB, Ecuador SENAE full resolution 0083-RE, Mexico DOF index and older RGCE, Colombia DIAN search without useful document, US CSMS 70373554 (broker deadline, historical candidate), Federal Register without useful new act. One Ecuador documentary revision; verified:false retained pending official publication date. No approved new events. 652 planned pairs not fully examined; snapshot used, Excel not checked. November GECEX audit and other pending items unresolved. Checkpoints unchanged. Pages inaccessible."
+      }
     }
   ],
   "scope": {
