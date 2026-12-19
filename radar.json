@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-19",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1092,6 +1092,124 @@
         "us_exclusions": "Proposed exemptions in Section V and annex, including certain Section 232 goods; verify exact tire coverage.",
         "htsus": "Product-specific coverage not established"
       }
+    },
+    {
+      "id": "br-siscomex-sistemas-026-2026",
+      "country": "Brasil",
+      "title": "CCT rodoviário: registro antecipado de CRT, MIC/DTA e Duimp",
+      "theme": "Procedimentos aduaneiros",
+      "risk": "Médio",
+      "date": "2026-12-18",
+      "reported_at": "2026-12-19",
+      "status": "Orientação operacional publicada",
+      "ncm": [],
+      "hs": "Transversal — sem código específico",
+      "naladi": "Não aplicável à medida transversal",
+      "nandina": "Não aplicável à medida transversal",
+      "source": "Siscomex",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-sistemas/comunicados/sistemas-no-2026-026",
+      "summary": "Recomenda manifestação antecipada dos documentos de transporte e registro da Duimp antes da chegada, observados requisitos. Aplicável a importações rodoviárias dos materiais monitorados; sem mudança tarifária.",
+      "action": "Alinhar transportadores e despachantes para antecipar documentação.",
+      "risk_reason": "Atrasos documentais podem impedir análise antecipada.",
+      "verified": true,
+      "history": [],
+      "product_family": "Procedimentos aduaneiros",
+      "product_name": "Medida transversal",
+      "en": {
+        "title": "Road CCT: early filing of CRT, MIC/DTA and Duimp",
+        "status": "Operational guidance issued",
+        "summary": "Recommends early transport document filing and Duimp registration before arrival, subject to applicable requirements. Applies to road imports of monitored materials; no tariff change.",
+        "action": "Coordinate early filing with carriers and brokers.",
+        "risk_reason": "Late documents may prevent early review.",
+        "history": [],
+        "product_family": "Customs procedures",
+        "product_name": "Cross-cutting measure",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
+    },
+    {
+      "id": "co-dian-intercom-2026-12-18",
+      "country": "Colômbia",
+      "title": "Início do intercâmbio digital de certificados de origem com Equador",
+      "theme": "Procedimentos aduaneiros",
+      "risk": "Médio",
+      "date": "2026-12-18",
+      "reported_at": "2026-12-19",
+      "status": "Início anunciado em 18/12",
+      "ncm": [],
+      "hs": "Transversal — sem código específico",
+      "naladi": "Não aplicável à medida transversal",
+      "nandina": "Não aplicável à medida transversal",
+      "source": "DIAN",
+      "url": "https://www.dian.gov.co/Paginas/Inicio.aspx",
+      "summary": "DIAN anuncia início do intercâmbio COD via INTERCOM em 18/12. Complementa boletim SENAE 135/2026 já registrado; aplica-se a operações bilaterais elegíveis à preferência CAN, sem mudança de alíquota.",
+      "action": "Validar transmissão e aceitação do COD com despachantes antes de solicitar preferência.",
+      "risk_reason": "Falha documental pode comprometer preferência.",
+      "verified": true,
+      "history": [],
+      "product_family": "Procedimentos aduaneiros",
+      "product_name": "Medida transversal",
+      "en": {
+        "title": "Digital origin certificate exchange with Ecuador begins",
+        "status": "Launch announced for Dec 18",
+        "summary": "DIAN announces COD exchange via INTERCOM starting Dec 18. Complements existing SENAE bulletin 135/2026; applies to eligible bilateral CAN preferential trade, without rate changes.",
+        "action": "Verify COD transmission and acceptance with brokers before claiming preference.",
+        "risk_reason": "Documentation failures may jeopardize preference.",
+        "history": [],
+        "product_family": "Customs procedures",
+        "product_name": "Cross-cutting measure",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
+    },
+    {
+      "id": "us-cbp-csms-70709133",
+      "country": "Estados Unidos",
+      "title": "CBP: pagamentos de 24/12 passam a vencer em 28/12",
+      "theme": "Procedimentos aduaneiros",
+      "risk": "Médio",
+      "date": "2026-12-18",
+      "reported_at": "2026-12-19",
+      "status": "Orientação de pagamento para 24/12/2026",
+      "ncm": [],
+      "hs": "Não aplicável — trilha americana por instrumento legal",
+      "naladi": "Não aplicável à medida transversal",
+      "nandina": "Não aplicável à medida transversal",
+      "source": "CBP CSMS 70709133",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436ef8d",
+      "summary": "Statements previamente transmitidos com data de impressão 24/12 continuam a imprimir nessa data; pagamento vence em 28/12 devido ao feriado federal.",
+      "action": "Ajustar calendário de pagamentos e confirmar com broker.",
+      "risk_reason": "Impacto direto na programação financeira aduaneira.",
+      "verified": true,
+      "history": [],
+      "product_family": "Procedimentos aduaneiros",
+      "product_name": "Medida transversal",
+      "section": "CBP / CSMS",
+      "legal_basis": "CSMS 70709133; ordem executiva de feriado citada, número não informado",
+      "us_stage": "Orientação operacional",
+      "us_product_scope": "Medida transversal — não restrita a produto",
+      "us_effective_date": "2026-12-24",
+      "us_rate": "Não aplicável",
+      "htsus": [],
+      "en": {
+        "title": "CBP: December 24 payments due December 28",
+        "status": "Payment guidance for Dec 24, 2026",
+        "summary": "Previously transmitted statements with Dec 24 print date still print that day; payment is due Dec 28 due to the federal holiday.",
+        "action": "Adjust payment calendar and confirm with broker.",
+        "risk_reason": "Direct impact on customs payment scheduling.",
+        "history": [],
+        "product_family": "Customs procedures",
+        "product_name": "Cross-cutting measure",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable",
+        "section": "CBP / CSMS",
+        "legal_basis": "CSMS 70709133; cited holiday executive order, number not provided",
+        "us_stage": "Operational guidance",
+        "us_product_scope": "Cross-cutting measure — not product-specific",
+        "us_effective_date": "2026-12-24",
+        "us_rate": "Not applicable"
+      }
     }
   ],
   "runs": [
@@ -1398,6 +1516,24 @@
       "en": {
         "status": "Partial research",
         "notes": "V4.2, four sequential roles. Targeted searches in five markets, Dec 8–15; Brazil Siscomex/RFB, Ecuador SENAE full resolution 0083-RE, Mexico DOF index and older RGCE, Colombia DIAN search without useful document, US CSMS 70373554 (broker deadline, historical candidate), Federal Register without useful new act. One Ecuador documentary revision; verified:false retained pending official publication date. No approved new events. 652 planned pairs not fully examined; snapshot used, Excel not checked. November GECEX audit and other pending items unresolved. Checkpoints unchanged. Pages inaccessible."
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 3,
+      "updated_events": 0,
+      "notes": "Buscas dirigidas nos cinco mercados, janela móvel 12–19/12, sem cobertura integral. Siscomex 026, DIAN COD e CBP CSMS 70709133 confirmados; SENAE 135 histórico reconfirmado sem duplicação. México DOF índice retornou atos anteriores. CVD Vietnã dezembro não confirmado; fonte oficial localizada refere-se a outubro. CSMS manutenção ACE 19–20/12 e cronograma 17/12 localizados. Excel não localizado; snapshot utilizado, 652 pares planejados, não cruzados integralmente. GECEX 979 e demais pendências não resolvidas. Checkpoints não avançados. Quatro papéis sequenciais, sem auditoria independente. Pages inacessível na consulta anterior à gravação.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted searches across five markets, Dec 12–19 rolling window, incomplete coverage. Siscomex 026, DIAN COD and CBP CSMS 70709133 confirmed; existing SENAE 135 reconfirmed without duplication. Mexico DOF index returned older acts. December Vietnam CVD not confirmed; official source found relates to October. ACE Dec 19–20 maintenance and Dec 17 schedule located. Excel not located; snapshot used, 652 planned pairs not fully matched. GECEX 979 and other pending items unresolved. Checkpoints unchanged. Four sequential roles, no independent audit. Pages inaccessible before write."
       }
     }
   ],
