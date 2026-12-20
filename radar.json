@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1210,6 +1210,41 @@
         "us_effective_date": "2026-12-24",
         "us_rate": "Not applicable"
       }
+    },
+    {
+      "id": "br-siscomex-116-2026-madeira",
+      "title": "Consulta pública sobre conformidade de embalagens de madeira",
+      "country": "Brasil",
+      "theme": "Compliance",
+      "risk": "Médio",
+      "date": "2026-12-16",
+      "reported_at": "2026-12-20",
+      "status": "Consulta pública por 60 dias; não é obrigação definitiva",
+      "ncm": [],
+      "hs": "Transversal",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "Siscomex Importação 116/2026; Portaria SDA/Mapa 1721/2026",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-116/",
+      "summary": "Consulta sobre programa de conformidade de embalagens e suportes de madeira no comércio internacional; exposição condicionada ao uso de pallets e caixotes no transporte de máquinas e insumos.",
+      "action": "Revisar embalagens de madeira com fornecedores e avaliar contribuição via Sisman; não alterar cadastro fiscal.",
+      "risk_reason": "Possível mudança de controles fitossanitários e liberação logística; minuta ainda não vinculante.",
+      "verified": true,
+      "history": [],
+      "product_family": "Logística e embalagem industrial",
+      "product_name": "Embalagens e suportes de madeira",
+      "en": {
+        "title": "Public consultation on wood packaging compliance",
+        "status": "60-day public consultation; not a final obligation",
+        "summary": "Consultation on a compliance program for wood packaging and supports in international trade; exposure depends on use of pallets and crates for machinery and inputs.",
+        "action": "Review wood packaging with suppliers and consider submitting comments via Sisman; do not change tax master data.",
+        "risk_reason": "Potential changes to phytosanitary controls and cargo clearance; draft is not binding.",
+        "history": [],
+        "product_family": "Logistics and industrial packaging",
+        "product_name": "Wood packaging and supports",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
     }
   ],
   "runs": [
@@ -1534,6 +1569,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted searches across five markets, Dec 12–19 rolling window, incomplete coverage. Siscomex 026, DIAN COD and CBP CSMS 70709133 confirmed; existing SENAE 135 reconfirmed without duplication. Mexico DOF index returned older acts. December Vietnam CVD not confirmed; official source found relates to October. ACE Dec 19–20 maintenance and Dec 17 schedule located. Excel not located; snapshot used, 652 planned pairs not fully matched. GECEX 979 and other pending items unresolved. Checkpoints unchanged. Four sequential roles, no independent audit. Pages inaccessible before write."
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 1,
+      "updated_events": 0,
+      "notes": "Busca dirigida 13–20/12. GECEX 244 e Siscomex 116 consultados; atos finais e anexos BK pendentes. SENAE 136/137 históricos localizados; DIAN e DOF sem resultado útil nesta busca. CBP CSMS 70698098 e 70690873 já mencionados no run anterior. Snapshot disponível, Excel não conferido; 652 pares planejados, não cruzados integralmente. GECEX novembro e verified:false pendentes. Pages inacessível. Checkpoints não avançados. Sem auditoria independente.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted Dec 13–20 search. GECEX 244 and Siscomex 116 reviewed; final acts and capital goods annexes pending. Historical SENAE 136/137 located; DIAN and DOF searches yielded no useful result. CBP CSMS 70698098 and 70690873 already mentioned in previous run. Snapshot available, Excel not checked; 652 planned pairs not fully matched. November GECEX and unverified records pending. Pages inaccessible. Checkpoints unchanged. No independent audit."
       }
     }
   ],
