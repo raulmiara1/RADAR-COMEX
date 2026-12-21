@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -660,14 +660,14 @@
       "risk": "Médio",
       "date": "2026-12-10",
       "reported_at": "2026-12-11",
-      "status": "Íntegra validada; data do Registro Oficial pendente",
+      "status": "Vigência confirmada pelo SENAE em 19/11/2026; edição do Registro Oficial não conferida diretamente",
       "ncm": [],
       "hs": "Não aplicável",
       "naladi": "Não aplicável",
       "nandina": "Não aplicável",
       "source": "SENAE Boletim 136-2026",
       "url": "https://www.aduana.gob.ec/gaceta-boletin/entrada-en-vigencia-de-la-resolucion-nro-senae-senae-2026-0083-re-manual-general-que-regula-el-procedimiento-para-acceder-al-beneficio-del-despacho-con-pago-garantizado/",
-      "summary": "A resolução 0083-RE de 05/11 estabelece despacho com pagamento garantido para importação a consumo. Arts. 4 e 7: média de valor aduaneiro superior a USD 300 mil nos três últimos anos fiscais e garantia de 120% dos tributos mensais projetados. Art. 9: autorização de pagamento no último dia útil do mês seguinte. Vigência na publicação no Registro Oficial; courier e operador postal a partir de 01/02/2028. Data exata da publicação ainda pendente de conferência independente.",
+      "summary": "A resolução 0083-RE de 05/11 estabelece despacho com pagamento garantido para importação a consumo. Arts. 4 e 7: média de valor aduaneiro superior a USD 300 mil nos três últimos anos fiscais e garantia de 120% dos tributos mensais projetados. Art. 9: autorização de pagamento no último dia útil do mês seguinte. Vigência na publicação no Registro Oficial; courier e operador postal a partir de 01/02/2028. SENAE confirma publicação em 19/11/2026, Terceiro Suplemento 413; edição não conferida diretamente.",
       "action": "Conferir elegibilidade, garantia e calendário de pagamentos com a equipe local antes de alterar o fluxo.",
       "risk_reason": "Exposição transversal de importações industriais, sem alteração tarifária confirmada.",
       "verified": false,
@@ -678,20 +678,31 @@
           "en": {
             "change": "Full text located: articles 2–11 and first final provision confirm conditions and effectiveness upon official publication; Official Register date not independently checked."
           }
+        },
+        {
+          "date": "2026-12-21",
+          "change": "SENAE, boletim 136, confirma publicação no Terceiro Suplemento do Registro Oficial 413 de 19/11/2026 e vigência nessa data, exceto courier/postal em 01/02/2028. Edição do Registro Oficial não localizada diretamente.",
+          "en": {
+            "change": "SENAE bulletin 136 confirms publication in the Third Supplement to Official Register 413 on November 19, 2026 and effectiveness on that date, except courier/postal on February 1, 2028. Official Register issue not directly located."
+          }
         }
       ],
       "product_family": "Transversal",
       "product_name": "Importações industriais",
       "en": {
         "title": "Entry into force: clearance with guaranteed payment",
-        "status": "Full text verified; Official Register date pending",
-        "summary": "Resolution 0083-RE of November 5 sets guaranteed-payment clearance for imports for consumption. Articles 4 and 7 require average customs value above USD 300,000 over the last three fiscal years and a guarantee of 120% of projected monthly duties and taxes. Article 9 provides payment authorization on the last business day of the following month. Effective upon Official Register publication; courier and postal operator provisions apply from February 1, 2028. Exact publication date awaits independent confirmation.",
+        "status": "Effective November 19, 2026 as confirmed by SENAE; Official Register issue not directly checked",
+        "summary": "Resolution 0083-RE of November 5 sets guaranteed-payment clearance for imports for consumption. Articles 4 and 7 require average customs value above USD 300,000 over the last three fiscal years and a guarantee of 120% of projected monthly duties and taxes. Article 9 provides payment authorization on the last business day of the following month. Effective upon Official Register publication; courier and postal operator provisions apply from February 1, 2028. SENAE confirms publication on November 19, 2026, Third Supplement 413; issue not directly checked.",
         "action": "Check eligibility, guarantee and payment calendar with the local team before changing workflows.",
         "risk_reason": "Cross-cutting exposure of industrial imports; no confirmed tariff change.",
         "history": [
           {
             "date": "2026-12-15",
             "change": "Full text located: articles 2–11 and first final provision confirm conditions and effectiveness upon official publication; Official Register date not independently checked."
+          },
+          {
+            "date": "2026-12-21",
+            "change": "SENAE bulletin 136 confirms publication in the Third Supplement to Official Register 413 on November 19, 2026 and effectiveness on that date, except courier/postal on February 1, 2028. Official Register issue not directly located."
           }
         ],
         "product_family": "Cross-cutting",
@@ -1587,6 +1598,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted Dec 13–20 search. GECEX 244 and Siscomex 116 reviewed; final acts and capital goods annexes pending. Historical SENAE 136/137 located; DIAN and DOF searches yielded no useful result. CBP CSMS 70698098 and 70690873 already mentioned in previous run. Snapshot available, Excel not checked; 652 planned pairs not fully matched. November GECEX and unverified records pending. Pages inaccessible. Checkpoints unchanged. No independent audit."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 0,
+      "updated_events": 1,
+      "notes": "Busca dirigida 14–21/12 nos cinco mercados; sem novos atos elegíveis confirmados. SENAE 136 revisado com data oficial informada pelo órgão; verified:false mantido por falta da edição do Registro Oficial. SENAE 138 de 10/12 localizado fora da janela, situação atual não confirmada. GECEX 979 reproduções secundárias, anexo primário pendente. CBP 70709133 já registrado; manutenção ACE já relatada. DIAN e México sem novos resultados úteis. Excel não conferido; snapshot de referência, 652 pares não cruzados integralmente. Índices e anexos incompletos, checkpoints inalterados. Pages inacessível. Sem auditoria independente.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted Dec 14–21 searches across five markets; no new eligible acts confirmed. SENAE 136 revised with official publication date reported by agency; verified:false retained because Official Register issue unavailable. SENAE 138 dated Dec 10 outside window, current status unconfirmed. GECEX 979 secondary reproductions, primary annex pending. CBP 70709133 already recorded; ACE maintenance previously reported. DIAN and Mexico no useful new results. Excel not checked; reference snapshot, 652 pairs not fully matched. Incomplete indexes and annexes, checkpoints unchanged. Pages inaccessible. No independent audit."
       }
     }
   ],
