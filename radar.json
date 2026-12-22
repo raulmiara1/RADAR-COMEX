@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1256,6 +1256,41 @@
         "naladi": "Not applicable",
         "nandina": "Not applicable"
       }
+    },
+    {
+      "id": "co-dian-syga-origen-maintenance-2026-12-22",
+      "title": "DIAN: manutenção do SYGA Importações e sistema de origem",
+      "country": "Colômbia",
+      "theme": "Operações aduaneiras",
+      "risk": "Médio",
+      "date": "2026-12-21",
+      "reported_at": "2026-12-22",
+      "status": "Manutenção programada para 22/12/2026; horário e retomada não confirmados",
+      "ncm": [],
+      "hs": "Não aplicável — medida transversal",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "DIAN — Notícias",
+      "url": "https://www.dian.gov.co/Prensa/Paginas/Noticias.aspx",
+      "summary": "DIAN anunciou indisponibilidade programada do Serviço Informático de Origem e SYGA Importações em 22/12. Abrange operações de importação de insumos, equipamentos e pneus que dependam desses sistemas; não altera tarifas.",
+      "action": "Confirmar horários com despachantes, antecipar ou reprogramar registros e certificados, documentar indisponibilidade e verificar retomada. Não presumir suspensão de prazos.",
+      "risk_reason": "Possíveis atrasos no desembaraço e na documentação de origem.",
+      "verified": true,
+      "history": [],
+      "product_family": "Transversal",
+      "product_name": "Sistemas aduaneiros",
+      "en": {
+        "title": "DIAN: maintenance of SYGA Imports and origin system",
+        "status": "Scheduled maintenance on Dec 22, 2026; hours and restoration unconfirmed",
+        "summary": "DIAN announced scheduled downtime of the origin information service and SYGA Imports on Dec 22. It affects imports of inputs, equipment and tires relying on these systems; no tariff change.",
+        "action": "Confirm hours with brokers, advance or reschedule filings and certificates, document downtime and verify restoration. Do not assume deadlines are suspended.",
+        "risk_reason": "Potential delays in customs clearance and origin documentation.",
+        "history": [],
+        "product_family": "Cross-cutting",
+        "product_name": "Customs systems",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
     }
   ],
   "runs": [
@@ -1616,6 +1651,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted Dec 14–21 searches across five markets; no new eligible acts confirmed. SENAE 136 revised with official publication date reported by agency; verified:false retained because Official Register issue unavailable. SENAE 138 dated Dec 10 outside window, current status unconfirmed. GECEX 979 secondary reproductions, primary annex pending. CBP 70709133 already recorded; ACE maintenance previously reported. DIAN and Mexico no useful new results. Excel not checked; reference snapshot, 652 pairs not fully matched. Incomplete indexes and annexes, checkpoints unchanged. Pages inaccessible. No independent audit."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 1,
+      "updated_events": 0,
+      "notes": "Busca dirigida 15–22/12; DIAN confirmou manutenção SYGA/origem. MDIC índice GECEX e DOU 990 consultados, anexos e 979 pendentes; SENAE 136–138 históricos, México sem resultado útil, CBP resultados antigos. Snapshot utilizado, Excel não conferido; 652 pares planejados, não cruzados integralmente; zero NCM com alteração tarifária confirmada. Checkpoints não avançados; Pages inacessível; sem auditoria independente.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted Dec 15–22 search; DIAN confirmed SYGA/origin maintenance. MDIC GECEX index and Official Gazette 990 reviewed, annexes and 979 pending; historical SENAE 136–138, no useful Mexico results, older CBP results. Snapshot used, Excel not checked; 652 planned pairs not fully matched; zero NCM with confirmed tariff change. Checkpoints unchanged; Pages inaccessible; no independent audit."
       }
     }
   ],
