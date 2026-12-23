@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1265,29 +1265,74 @@
       "risk": "Médio",
       "date": "2026-12-21",
       "reported_at": "2026-12-22",
-      "status": "Manutenção programada para 22/12/2026; horário e retomada não confirmados",
+      "status": "Manutenção programada em 22/12/2026; retomada não confirmada",
       "ncm": [],
       "hs": "Não aplicável — medida transversal",
       "naladi": "Não aplicável",
       "nandina": "Não aplicável",
       "source": "DIAN — Notícias",
-      "url": "https://www.dian.gov.co/Prensa/Paginas/Noticias.aspx",
-      "summary": "DIAN anunciou indisponibilidade programada do Serviço Informático de Origem e SYGA Importações em 22/12. Abrange operações de importação de insumos, equipamentos e pneus que dependam desses sistemas; não altera tarifas.",
+      "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Ventana-de-mantenimiento-Origen-y-SYGA-22-de-diciembre.aspx",
+      "summary": "Origem: 07h–11h Bogotá (09h–13h Brasília; 12h–16h UTC). SYGA Importações: 20h–22h Bogotá (22h de 22/12 a 00h de 23/12 Brasília; 01h–03h UTC de 23/12). Horários programados, sem confirmação de retomada ou prorrogação de prazos.",
       "action": "Confirmar horários com despachantes, antecipar ou reprogramar registros e certificados, documentar indisponibilidade e verificar retomada. Não presumir suspensão de prazos.",
       "risk_reason": "Possíveis atrasos no desembaraço e na documentação de origem.",
       "verified": true,
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Comunicado primário revalidado; URL e horários programados corrigidos."
+        }
+      ],
       "product_family": "Transversal",
       "product_name": "Sistemas aduaneiros",
       "en": {
         "title": "DIAN: maintenance of SYGA Imports and origin system",
-        "status": "Scheduled maintenance on Dec 22, 2026; hours and restoration unconfirmed",
-        "summary": "DIAN announced scheduled downtime of the origin information service and SYGA Imports on Dec 22. It affects imports of inputs, equipment and tires relying on these systems; no tariff change.",
+        "status": "Scheduled maintenance on Dec 22, 2026; restoration unconfirmed",
+        "summary": "Origin system: 07:00–11:00 Bogotá (09:00–13:00 Brasília; 12:00–16:00 UTC). SYGA Imports: 20:00–22:00 Bogotá (22:00 Dec 22 to 00:00 Dec 23 Brasília; 01:00–03:00 UTC Dec 23). Scheduled hours only; restoration and deadline extensions unconfirmed.",
         "action": "Confirm hours with brokers, advance or reschedule filings and certificates, document downtime and verify restoration. Do not assume deadlines are suspended.",
         "risk_reason": "Potential delays in customs clearance and origin documentation.",
-        "history": [],
+        "history": [
+          {
+            "date": "2026-12-23",
+            "change": "Primary notice revalidated; URL and scheduled hours corrected."
+          }
+        ],
         "product_family": "Cross-cutting",
         "product_name": "Customs systems",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
+    },
+    {
+      "id": "br-rfb-cgibs-19-2026-import-base",
+      "title": "CBS e IBS na importação: taxas integrantes da base de cálculo",
+      "country": "Brasil",
+      "theme": "Tributação aduaneira",
+      "risk": "Alto",
+      "date": "2026-12-21",
+      "reported_at": "2026-12-23",
+      "status": "Publicado no DOU em 21/12 e disponibilizado pelo CGIBS em 22/12; vigência conforme art. 4º",
+      "ncm": [],
+      "hs": "Não aplicável — medida transversal condicionada",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "DOU, edição extra 239-A, p. 1, Ato Conjunto RFB/CGIBS 19/2026",
+      "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=21%2F12%2F2026&jornal=600&pagina=1",
+      "summary": "Taxas especificadas no art. 2º integram a base de CBS/IBS quando incidentes até a liberação, inclusive conformidade e metrologia. Informar na Duimp ou DIR até automatização; licença para múltiplas declarações: apropriação integral na primeira operação. Alcance transversal condicionado, inclusive pneus, insumos e equipamentos sujeitos às taxas; sem alteração de alíquota por NCM.",
+      "action": "Revisar parametrização fiscal, identificar taxas efetivamente incidentes e testar declaração e rateio com despachantes.",
+      "risk_reason": "Risco de cálculo incorreto e divergência declaratória em importações sujeitas às taxas.",
+      "verified": true,
+      "history": [],
+      "product_family": "Transversal",
+      "product_name": "Importação de bens materiais",
+      "en": {
+        "title": "Import CBS and IBS: fees included in the tax base",
+        "status": "Published in the Official Gazette on Dec 21 and made available by CGIBS on Dec 22; effective under article 4",
+        "summary": "Fees specified in article 2 enter the CBS/IBS base when incurred before or upon release, including conformity and metrology fees. Declare in Duimp or DIR until automated; licenses covering multiple declarations: allocate the full amount to the first import. Conditional cross-cutting scope, including tires, inputs and equipment subject to these fees; no NCM-specific rate change.",
+        "action": "Review tax configuration, identify applicable fees and test declaration and allocation with brokers.",
+        "risk_reason": "Risk of incorrect calculations and declaration discrepancies for imports subject to these fees.",
+        "history": [],
+        "product_family": "Cross-cutting",
+        "product_name": "Imports of tangible goods",
         "naladi": "Not applicable",
         "nandina": "Not applicable"
       }
@@ -1669,6 +1714,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted Dec 15–22 search; DIAN confirmed SYGA/origin maintenance. MDIC GECEX index and Official Gazette 990 reviewed, annexes and 979 pending; historical SENAE 136–138, no useful Mexico results, older CBP results. Snapshot used, Excel not checked; 652 planned pairs not fully matched; zero NCM with confirmed tariff change. Checkpoints unchanged; Pages inaccessible; no independent audit."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Colômbia",
+        "Equador",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 1,
+      "updated_events": 1,
+      "notes": "Buscas dirigidas nos cinco mercados; DOU e DIAN primários validados. Demais buscas sem evidência útil suficiente. Snapshot de 163 códigos, Excel não conferido, cruzamento integral não realizado; zero NCM com mudança tarifária específica confirmada. Backlog e checkpoints pendentes. Pages não verificado.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted searches in five markets; primary Gazette and DIAN sources validated. Other searches yielded insufficient useful evidence. 163-code snapshot, Excel not checked, full matching incomplete; zero NCM with confirmed specific tariff change. Backlog and checkpoints pending. Pages unverified."
       }
     }
   ],
