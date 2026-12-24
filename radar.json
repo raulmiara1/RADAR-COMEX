@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1336,6 +1336,111 @@
         "naladi": "Not applicable",
         "nandina": "Not applicable"
       }
+    },
+    {
+      "id": "br-siscomex-export-032-2026",
+      "date": "2026-12-22",
+      "title": "Drawback suspensão: dispensa de habilitação adicional até junho de 2027",
+      "country": "Brasil",
+      "theme": "Procedimentos aduaneiros",
+      "risk": "Médio",
+      "reported_at": "2026-12-24",
+      "status": "Comunicado oficial; ato base 17/2026 citado, DOU não conferido",
+      "ncm": [],
+      "hs": "Não aplicável — transversal",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "Siscomex",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-exportacao/comunicados/exportacao-no-2026-032",
+      "summary": "DECEX informa dispensa de habilitação adicional RFB/CGIBS para suspensão de IBS/CBS até 30/06/2027; ato concessório SECEX permanece referência. Aplicável aos insumos elegíveis vinculados ao regime.",
+      "action": "Revisar atos concessórios e parametrização IBS/CBS; conferir ato base antes de alteração fiscal.",
+      "risk_reason": "Risco de perda de benefício por parametrização incorreta.",
+      "verified": false,
+      "history": [],
+      "product_family": "Medida transversal",
+      "product_name": "Operações aduaneiras condicionadas",
+      "en": {
+        "title": "Drawback suspension: additional authorization waived through June 2027",
+        "status": "Official notice; underlying Joint Act 17/2026 cited, Gazette not checked",
+        "summary": "DECEX announces waiver of additional RFB/CGIBS authorization for IBS/CBS suspension through June 30, 2027; SECEX drawback authorization remains the reference. Applies to eligible inputs under the regime.",
+        "action": "Review drawback authorizations and IBS/CBS settings; check underlying act before tax changes.",
+        "risk_reason": "Risk of losing benefits through incorrect settings.",
+        "history": [],
+        "product_family": "Cross-cutting measure",
+        "product_name": "Conditional customs operations",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
+    },
+    {
+      "id": "br-siscomex-import-117-2026",
+      "date": "2026-12-21",
+      "title": "Duimp: nacionalização de bens em admissão temporária automática",
+      "country": "Brasil",
+      "theme": "Procedimentos aduaneiros",
+      "risk": "Médio",
+      "reported_at": "2026-12-24",
+      "status": "Orientação operacional implementada",
+      "ncm": [],
+      "hs": "Não aplicável — transversal",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "Siscomex",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-117",
+      "summary": "SED 09 passa a contemplar nacionalização de bens em admissão temporária automática, incluindo unidades de carga, acessórios e embalagens retornáveis; orientação 044/2026 sem efeito. Vínculo transversal condicionado à logística industrial.",
+      "action": "Revisar fluxos de nacionalização com despachantes; não estender automaticamente a toda admissão temporária.",
+      "risk_reason": "Uso de declaração inadequada pode atrasar liberação.",
+      "verified": true,
+      "history": [],
+      "product_family": "Medida transversal",
+      "product_name": "Operações aduaneiras condicionadas",
+      "en": {
+        "title": "Duimp: permanent importation of goods under automatic temporary admission",
+        "status": "Operational guidance implemented",
+        "summary": "SED 09 now covers permanent importation of goods under automatic temporary admission, including cargo units, accessories and returnable packaging; notice 044/2026 superseded. Conditional cross-cutting relevance to industrial logistics.",
+        "action": "Review permanent importation workflows with brokers; do not automatically extend to all temporary admission.",
+        "risk_reason": "Incorrect declaration may delay clearance.",
+        "history": [],
+        "product_family": "Cross-cutting measure",
+        "product_name": "Conditional customs operations",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
+    },
+    {
+      "id": "br-siscomex-systems-027-2026",
+      "date": "2026-12-21",
+      "title": "Siscomex: alterações de unidades e recintos e parada programada",
+      "country": "Brasil",
+      "theme": "Procedimentos aduaneiros",
+      "risk": "Alto",
+      "reported_at": "2026-12-24",
+      "status": "Comunicado operacional; parada prevista 01–02/01/2027",
+      "ncm": [],
+      "hs": "Não aplicável — transversal",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "Siscomex",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-sistemas/comunicados/sistemas-no-2026-027",
+      "summary": "Nova estrutura RFB com efeitos em 30/12; possíveis mudanças de códigos e jurisdições. Indisponibilidade prevista de 22h de 01/01 a 08h de 02/01/2027. Impacto transversal em declarações de insumos, pneus e equipamentos.",
+      "action": "Planejar embarques e registros fora da janela; validar tabelas de unidades e recintos nos sistemas próprios.",
+      "risk_reason": "Parada prevista e possível rejeição por códigos desatualizados.",
+      "verified": true,
+      "history": [],
+      "product_family": "Medida transversal",
+      "product_name": "Operações aduaneiras condicionadas",
+      "en": {
+        "title": "Siscomex: customs office and facility changes and scheduled outage",
+        "status": "Operational notice; outage scheduled January 1–2, 2027",
+        "summary": "New RFB structure effective December 30; possible code and jurisdiction changes. Scheduled outage from 10 p.m. January 1 to 8 a.m. January 2, 2027. Cross-cutting impact on declarations for inputs, tires and equipment.",
+        "action": "Schedule shipments and filings outside the outage; validate office and facility tables in internal systems.",
+        "risk_reason": "Scheduled downtime and possible rejection due to outdated codes.",
+        "history": [],
+        "product_family": "Cross-cutting measure",
+        "product_name": "Conditional customs operations",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
     }
   ],
   "runs": [
@@ -1732,6 +1837,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted searches in five markets; primary Gazette and DIAN sources validated. Other searches yielded insufficient useful evidence. 163-code snapshot, Excel not checked, full matching incomplete; zero NCM with confirmed specific tariff change. Backlog and checkpoints pending. Pages unverified."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 3,
+      "updated_events": 0,
+      "notes": "Busca dirigida 18–24/12; três comunicados Siscomex, dois verificados como orientações e um pendente de ato base. Demais mercados sem evidência útil suficiente. Índice GECEX consultado; anexos, backlog 979, demais registros não verificados e CBP/CSMS pendentes. Snapshot 163 códigos, Excel não conferido, 652 pares não cruzados integralmente; zero NCM com alteração específica confirmada. Checkpoints não avançados. Pages não acessível na consulta prévia.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted Dec 18–24 searches; three Siscomex notices, two verified as guidance and one pending underlying act. Other markets yielded insufficient evidence. GECEX index checked; annexes, 979 backlog, other unverified records and CBP/CSMS pending. 163-code snapshot, Excel not checked, 652 pairs not fully matched; zero NCM with confirmed specific changes. Checkpoints unchanged. Pages inaccessible in prior check."
       }
     }
   ],
