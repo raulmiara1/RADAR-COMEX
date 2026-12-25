@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1345,32 +1345,48 @@
       "theme": "Procedimentos aduaneiros",
       "risk": "Médio",
       "reported_at": "2026-12-24",
-      "status": "Comunicado oficial; ato base 17/2026 citado, DOU não conferido",
+      "status": "Ato vigente; dispensa até 30/06/2027",
       "ncm": [],
       "hs": "Não aplicável — transversal",
       "naladi": "Não aplicável",
       "nandina": "Não aplicável",
-      "source": "Siscomex",
+      "source": "RFB/CGIBS — Ato Conjunto 17/2026; Siscomex Exportação 032/2026",
       "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-exportacao/comunicados/exportacao-no-2026-032",
-      "summary": "DECEX informa dispensa de habilitação adicional RFB/CGIBS para suspensão de IBS/CBS até 30/06/2027; ato concessório SECEX permanece referência. Aplicável aos insumos elegíveis vinculados ao regime.",
-      "action": "Revisar atos concessórios e parametrização IBS/CBS; conferir ato base antes de alteração fiscal.",
+      "summary": "Arts. 2–3 dispensam habilitação adicional para IBS/CBS até 30/06/2027, condicionada a ato concessório de drawback suspensão válido. Não altera alíquotas nem dispensa o ato concessório.",
+      "action": "Conferir validade dos atos concessórios e parametrização IBS/CBS; manter documentação comprobatória.",
       "risk_reason": "Risco de perda de benefício por parametrização incorreta.",
-      "verified": false,
-      "history": [],
+      "verified": true,
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Validação dos arts. 2–3 no texto oficial RFB e cópia CGIBS; publicação DOU 17/12/2026.",
+          "en": {
+            "change": "Articles 2–3 validated against official RFB text and CGIBS copy; Gazette publication December 17, 2026."
+          }
+        }
+      ],
       "product_family": "Medida transversal",
       "product_name": "Operações aduaneiras condicionadas",
       "en": {
         "title": "Drawback suspension: additional authorization waived through June 2027",
-        "status": "Official notice; underlying Joint Act 17/2026 cited, Gazette not checked",
-        "summary": "DECEX announces waiver of additional RFB/CGIBS authorization for IBS/CBS suspension through June 30, 2027; SECEX drawback authorization remains the reference. Applies to eligible inputs under the regime.",
-        "action": "Review drawback authorizations and IBS/CBS settings; check underlying act before tax changes.",
+        "status": "Act in force; waiver through June 30, 2027",
+        "summary": "Articles 2–3 waive additional IBS/CBS authorization through June 30, 2027, subject to a valid drawback suspension authorization. No rate change or waiver of the drawback authorization itself.",
+        "action": "Check validity of drawback authorizations and IBS/CBS settings; retain supporting documents.",
         "risk_reason": "Risk of losing benefits through incorrect settings.",
-        "history": [],
+        "history": [
+          {
+            "date": "2026-12-25",
+            "change": "Articles 2–3 validated against official RFB text and CGIBS copy; Gazette publication December 17, 2026."
+          }
+        ],
         "product_family": "Cross-cutting measure",
         "product_name": "Conditional customs operations",
         "naladi": "Not applicable",
         "nandina": "Not applicable"
-      }
+      },
+      "legal_act_date": "2026-12-15",
+      "legal_publication_date": "2026-12-17",
+      "legal_url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=155212"
     },
     {
       "id": "br-siscomex-import-117-2026",
@@ -1855,6 +1871,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted Dec 18–24 searches; three Siscomex notices, two verified as guidance and one pending underlying act. Other markets yielded insufficient evidence. GECEX index checked; annexes, 979 backlog, other unverified records and CBP/CSMS pending. 163-code snapshot, Excel not checked, 652 pairs not fully matched; zero NCM with confirmed specific changes. Checkpoints unchanged. Pages inaccessible in prior check."
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 0,
+      "updated_events": 1,
+      "notes": "Buscas dirigidas 19–25/12; ato RFB/CGIBS 17 validado em texto oficial. Demais buscas sem evidência nova suficiente. Excel original não conferido; cruzamento dos 652 pares, anexos GECEX, CBP/CSMS e demais pendências incompletos. Checkpoints mantidos. Pages não acessível.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted Dec 19–25 searches; RFB/CGIBS Joint Act 17 validated against official text. Other searches yielded insufficient new evidence. Original spreadsheet not checked; 652-pair matching, GECEX annexes, CBP/CSMS and remaining backlog incomplete. Checkpoints unchanged. Pages inaccessible."
       }
     }
   ],
