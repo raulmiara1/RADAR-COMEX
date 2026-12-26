@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1457,6 +1457,41 @@
         "naladi": "Not applicable",
         "nandina": "Not applicable"
       }
+    },
+    {
+      "id": "br-rfb-cgibs-rtc-transition-2026-12-24",
+      "title": "Reforma tributária: RFB e CGIBS orientam adiamento da cobrança para março de 2027",
+      "country": "Brasil",
+      "theme": "Tributação aduaneira",
+      "risk": "Alto",
+      "date": "2026-12-24",
+      "reported_at": "2026-12-26",
+      "status": "Comunicado oficial; acordo homologado pelo relator com eficácia imediata, submetido a referendo; resultado plenário não confirmado nesta rodada",
+      "ncm": [],
+      "hs": "Não aplicável — transversal",
+      "naladi": "Não aplicável",
+      "nandina": "Não aplicável",
+      "source": "RFB/CGIBS — comunicado conjunto de 24/12/2026",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+      "summary": "Orientação oficial prevê cobrança dos novos tributos em 01/03/2027 e manutenção do regime anterior até 28/02; destaque documental de IBS/CBS continua em teste. Impacto transversal em importações de pneus, insumos e equipamentos; implementação específica Duimp e resultado do referendo pendentes de confirmação.",
+      "action": "Revisar calendário de parametrização, manter testes e validar instruções Duimp e decisão plenária antes de alterar recolhimentos.",
+      "risk_reason": "Risco de recolhimento incorreto e divergências sistêmicas na transição.",
+      "verified": true,
+      "history": [],
+      "product_family": "Transversal",
+      "product_name": "Importações e transição tributária",
+      "en": {
+        "title": "Tax reform: RFB and CGIBS guidance postpones collection to March 2027",
+        "status": "Official guidance; agreement approved by reporting justice with immediate effect, subject to plenary review; outcome not confirmed in this run",
+        "summary": "Official guidance provides for collection of new taxes from March 1, 2027 and retention of the previous regime through February 28; IBS/CBS document reporting remains in testing. Cross-cutting impact on imports of tires, inputs and equipment; specific Duimp implementation and plenary outcome remain unconfirmed.",
+        "action": "Review configuration schedule, continue testing and validate Duimp instructions and plenary decision before changing payments.",
+        "risk_reason": "Risk of incorrect payments and system discrepancies during transition.",
+        "history": [],
+        "product_family": "Cross-cutting",
+        "product_name": "Imports and tax transition",
+        "naladi": "Not applicable",
+        "nandina": "Not applicable"
+      }
     }
   ],
   "runs": [
@@ -1889,6 +1924,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted Dec 19–25 searches; RFB/CGIBS Joint Act 17 validated against official text. Other searches yielded insufficient new evidence. Original spreadsheet not checked; 652-pair matching, GECEX annexes, CBP/CSMS and remaining backlog incomplete. Checkpoints unchanged. Pages inaccessible."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 1,
+      "updated_events": 0,
+      "notes": "Buscas dirigidas 20–26/12; comunicado RFB/CGIBS confirmado, referendo e implementação Duimp pendentes. DIAN fiscalização de pneus sem nova regra. Demais mercados inconclusivos. Excel original não conferido; anexos GECEX, 652 pares, CSMS e registros não verificados não auditados integralmente. Checkpoints mantidos. Pages inacessível na consulta.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted Dec 20–26 searches; RFB/CGIBS guidance confirmed, plenary review and Duimp implementation pending. DIAN tire enforcement without new rule. Other markets inconclusive. Original spreadsheet not checked; GECEX annexes, 652 pairs, CSMS and unverified records not fully audited. Checkpoints unchanged. Pages inaccessible during check."
       }
     }
   ],
