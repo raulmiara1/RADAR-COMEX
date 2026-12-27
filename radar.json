@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1492,6 +1492,59 @@
         "naladi": "Not applicable",
         "nandina": "Not applicable"
       }
+    },
+    {
+      "id": "us-commerce-a-549-848-2026-12-23",
+      "country": "Estados Unidos",
+      "title": "Pneus de carga da Tailândia: resultados preliminares de revisão antidumping",
+      "theme": "Antidumping",
+      "risk": "Médio",
+      "date": "2026-12-23",
+      "reported_at": "2026-12-27",
+      "status": "Resultados preliminares; encerramento parcial da revisão",
+      "ncm": [],
+      "hs": "Não aplicável — trilha americana por instrumento legal",
+      "naladi": "Não aplicável — trilha americana por instrumento legal",
+      "nandina": "Não aplicável — trilha americana por instrumento legal",
+      "source": "Commerce/ITA — Federal Register, 91 FR 85301",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26096/truck-and-bus-tires-from-the-kingdom-of-thailand-preliminary-results-and-rescission-in-part-of",
+      "summary": "Margens preliminares: Prinx 5,34%, Sentury 24,77%, empresas não examinadas individualmente 10,93%. Revisão encerrada para dez empresas; novos depósitos dependem dos resultados finais.",
+      "action": "Conferir fabricante/exportador, exposição histórica e certificado de não reembolso; não alterar depósitos com base nas margens preliminares.",
+      "risk_reason": "Possível alteração futura de custos e liquidação de entradas anteriores.",
+      "verified": true,
+      "history": [],
+      "product_family": "Pneus acabados",
+      "product_name": "Pneus de caminhões e ônibus",
+      "section": "Antidumping",
+      "legal_basis": "Tariff Act of 1930, section 751(a)",
+      "us_stage": "Revisão administrativa — resultados preliminares e encerramento parcial",
+      "us_origin": "Tailândia",
+      "us_product_scope": "Pneus de caminhões e ônibus abrangidos pela ordem 89 FR 102111; descrição integral da ordem não conferida.",
+      "us_rate": "Margens preliminares: 5,34%, 24,77%, 10,93%; não são novos depósitos vigentes.",
+      "us_effective_date": "Aviso aplicável em 23/12/2026; novos depósitos somente após resultados finais.",
+      "us_exclusions": "Encerramento da revisão para dez empresas do Apêndice III; não equivale a exclusão da ordem.",
+      "htsus": [],
+      "case_number": "A-549-848",
+      "en": {
+        "title": "Truck and bus tires from Thailand: preliminary antidumping review results",
+        "status": "Preliminary results; partial rescission of review",
+        "summary": "Preliminary margins: Prinx 5.34%, Sentury 24.77%, non-selected companies 10.93%. Review rescinded for ten companies; new deposits depend on final results.",
+        "action": "Check producer/exporter, historical exposure and reimbursement certificate; do not change deposits based on preliminary margins.",
+        "risk_reason": "Potential future cost changes and assessment of prior entries.",
+        "history": [],
+        "product_family": "Finished tires",
+        "product_name": "Truck and bus tires",
+        "section": "Antidumping",
+        "legal_basis": "Tariff Act of 1930, section 751(a)",
+        "us_stage": "Administrative review — preliminary results and partial rescission",
+        "us_origin": "Thailand",
+        "us_product_scope": "Truck and bus tires covered by order 89 FR 102111; full order description not checked.",
+        "us_rate": "Preliminary margins: 5.34%, 24.77%, 10.93%; not new effective deposits.",
+        "us_effective_date": "Notice applicable December 23, 2026; new deposits only after final results.",
+        "us_exclusions": "Review rescinded for ten Appendix III companies; not exclusion from the order.",
+        "naladi": "Not applicable — US legal instrument track",
+        "nandina": "Not applicable — US legal instrument track"
+      }
     }
   ],
   "runs": [
@@ -1942,6 +1995,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted Dec 20–26 searches; RFB/CGIBS guidance confirmed, plenary review and Duimp implementation pending. DIAN tire enforcement without new rule. Other markets inconclusive. Original spreadsheet not checked; GECEX annexes, 652 pairs, CSMS and unverified records not fully audited. Checkpoints unchanged. Pages inaccessible during check."
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 1,
+      "updated_events": 0,
+      "notes": "Buscas dirigidas 21–27/12; revisão AD EUA A-549-848 localizada. STF sem confirmação adicional do referendo; SENAE 136 reconfirmado sem validação integral do Registro Oficial. Excel, anexos, 652 pares, demais pendências e CSMS não auditados integralmente. Pages inacessível. Checkpoints mantidos.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted Dec 21–27 searches; US AD review A-549-848 found. No additional confirmation of STF plenary review; SENAE 136 reconfirmed without full Official Register validation. Spreadsheet, annexes, 652 pairs, other backlog and CSMS not fully audited. Pages inaccessible. Checkpoints unchanged."
       }
     }
   ],
