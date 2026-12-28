@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -877,7 +877,15 @@
       "nandina": "Não aplicável — trilha americana por instrumento legal",
       "reported_at": "2026-12-14",
       "verified": true,
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "CSMS 70729636 de 22/12: implantação técnica ACE CERT em 22/12/2026 e PROD em 05/01/2027; publicados CATAIR e dicionários de erros atualizados. Não altera os prazos de transição já registrados.",
+          "en": {
+            "change": "CSMS 70729636 of Dec 22: ACE technical deployment in CERT on Dec 22, 2026 and PROD on Jan 5, 2027; updated CATAIR and error dictionaries published. Previously recorded transition deadlines unchanged."
+          }
+        }
+      ],
       "id": "us-cbp-csms-70652318-foreign-ior-2026",
       "title": "CBP: transição das novas exigências para importadores de registro",
       "theme": "Legislação",
@@ -897,8 +905,8 @@
       "case_number": "USCBP-2026-1387",
       "csms_number": "70652318",
       "status": "Vigência em 05/01/2027; implementação faseada",
-      "summary": "O CBP anunciou em 11/12 flexibilidade para a regra de importadores de registro estrangeiros publicada em 06/11. A declaração de condição de IOR americano ou estrangeiro será obrigatória a partir de 05/01/2027. Na fase inicial, o ACE emitirá avisos em vez de rejeições até 05/05/2027. Haverá flexibilidade temporária quanto à qualificação CTPAT dos despachantes. A regra base prevê conformidade plena dos brokers até 06/05/2027; o CBP ainda anunciará prazo para solicitação CTPAT elegível à exceção.",
-      "action": "Revisar a qualificação dos IORs, cadastro, campos de declaração no ACE e situação CTPAT dos brokers. Confirmar procedimentos e exceções com o despachante antes de 05/01; acompanhar orientações posteriores.",
+      "summary": "O CBP anunciou em 11/12 flexibilidade para a regra de importadores de registro estrangeiros publicada em 06/11. A declaração de condição de IOR americano ou estrangeiro será obrigatória a partir de 05/01/2027. Na fase inicial, o ACE emitirá avisos em vez de rejeições até 05/05/2027. Haverá flexibilidade temporária quanto à qualificação CTPAT dos despachantes. A regra base prevê conformidade plena dos brokers até 06/05/2027; o CBP ainda anunciará prazo para solicitação CTPAT elegível à exceção. CSMS 70729636 de 22/12: implantação técnica ACE CERT em 22/12/2026 e PROD em 05/01/2027; publicados CATAIR e dicionários de erros atualizados. Não altera os prazos de transição já registrados.",
+      "action": "Revisar a qualificação dos IORs, cadastro, campos de declaração no ACE e situação CTPAT dos brokers. Confirmar procedimentos e exceções com o despachante antes de 05/01; acompanhar orientações posteriores. Testar Entry Summary V114, Query V29, Error Dictionary V58 e Cargo Release V41.2 com o broker.",
       "risk_reason": "Alto: novos requisitos podem comprometer o desembaraço se a qualificação ou declaração do IOR não estiver correta; exposição depende do modelo de importação.",
       "match_type": "Transversal — aplicabilidade condicionada ao IOR",
       "verification_scope": "Comunicado e regra base conferidos; prazo da exceção CTPAT ainda não anunciado.",
@@ -910,6 +918,10 @@
         {
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22735.htm",
           "location": "DATES; 91 FR 69977, seções VI e VII"
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373fa4",
+          "location": "Corpo do CSMS 70729636"
         }
       ],
       "en": {
@@ -918,8 +930,8 @@
         "nandina": "Not applicable — US legal instrument tracking",
         "title": "CBP: phased implementation of new importer-of-record requirements",
         "status": "Effective January 5, 2027; phased enforcement",
-        "summary": "On December 11 CBP announced transition flexibility for the November 6 foreign importer-of-record rule. From January 5, 2027 IORs must declare whether they qualify as US or foreign IORs. ACE will issue warnings rather than rejections through May 5, 2027 during phased enforcement. Temporary flexibility applies to broker CTPAT qualification. The underlying rule expects full broker compliance by May 6; CBP has yet to announce the qualifying CTPAT application cutoff.",
-        "action": "Review IOR qualification, registrations, ACE declaration fields and brokers' CTPAT status. Confirm procedures and exceptions before January 5 and monitor further guidance.",
+        "summary": "On December 11 CBP announced transition flexibility for the November 6 foreign importer-of-record rule. From January 5, 2027 IORs must declare whether they qualify as US or foreign IORs. ACE will issue warnings rather than rejections through May 5, 2027 during phased enforcement. Temporary flexibility applies to broker CTPAT qualification. The underlying rule expects full broker compliance by May 6; CBP has yet to announce the qualifying CTPAT application cutoff. CSMS 70729636 of Dec 22: ACE technical deployment in CERT on Dec 22, 2026 and PROD on Jan 5, 2027; updated CATAIR and error dictionaries published. Previously recorded transition deadlines unchanged.",
+        "action": "Review IOR qualification, registrations, ACE declaration fields and brokers' CTPAT status. Confirm procedures and exceptions before January 5 and monitor further guidance. Test Entry Summary V114, Query V29, Error Dictionary V58 and Cargo Release V41.2 with the broker.",
         "risk_reason": "High: incorrect IOR qualification or declarations may disrupt clearance; exposure depends on the importing model.",
         "legal_basis": "91 FR 69977; EO 14411, Section 2; 19 CFR Parts 110, 111, 141, 142 and 171",
         "us_stage": "Interim final rule — implementation guidance",
@@ -928,7 +940,13 @@
         "us_rate": "Not applicable",
         "us_effective_date": "January 5, 2027; ACE warnings through May 5, 2027",
         "us_exclusions": "Temporary flexibility for CTPAT-certified or validated brokers; application cutoff to be announced.",
-        "htsus": "Not applicable"
+        "htsus": "Not applicable",
+        "history": [
+          {
+            "date": "2026-12-28",
+            "change": "CSMS 70729636 of Dec 22: ACE technical deployment in CERT on Dec 22, 2026 and PROD on Jan 5, 2027; updated CATAIR and error dictionaries published. Previously recorded transition deadlines unchanged."
+          }
+        ]
       }
     },
     {
@@ -2013,6 +2031,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted Dec 21–27 searches; US AD review A-549-848 found. No additional confirmation of STF plenary review; SENAE 136 reconfirmed without full Official Register validation. Spreadsheet, annexes, 652 pairs, other backlog and CSMS not fully audited. Pages inaccessible. Checkpoints unchanged."
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 0,
+      "updated_events": 1,
+      "notes": "Buscas dirigidas 22–28/12 em cinco mercados; CSMS 70729636 atualiza implementação IOR; CSMS 70739585 anuncia calendário PMS 2027 (anexo não conferido). DIAN manutenção reconfirmada, já corrigida; RFB sem texto legível e DOU inacessível nesta rodada, revisão anterior preservada. Excel original, anexos GECEX, 652 pares, demais pendências e índices completos não auditados. Checkpoints mantidos. Pages inacessível antes do commit.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted Dec 22–28 searches across five markets; CSMS 70729636 updates IOR implementation; CSMS 70739585 announces 2027 PMS calendar (attachment not checked). DIAN maintenance reconfirmed, already corrected; RFB text unreadable and Gazette inaccessible this run, previous revision retained. Original spreadsheet, GECEX annexes, 652 pairs, remaining backlog and full indexes not audited. Checkpoints unchanged. Pages inaccessible before commit."
       }
     }
   ],
