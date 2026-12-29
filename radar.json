@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -884,6 +884,13 @@
           "en": {
             "change": "CSMS 70729636 of Dec 22: ACE technical deployment in CERT on Dec 22, 2026 and PROD on Jan 5, 2027; updated CATAIR and error dictionaries published. Previously recorded transition deadlines unchanged."
           }
+        },
+        {
+          "date": "2026-12-29",
+          "change": "CSMS 70738275 esclarece rejeição imediata por ausência de declaração IOR, duas validações com avisos temporários e prazo CTPAT de 31/01/2027. TFR anunciada, publicação não confirmada.",
+          "en": {
+            "change": "CSMS 70738275 clarifies immediate rejection for missing IOR declaration, two validations subject to temporary warnings and January 31, 2027 CTPAT deadline. TFR announced, publication not confirmed."
+          }
         }
       ],
       "id": "us-cbp-csms-70652318-foreign-ior-2026",
@@ -891,25 +898,25 @@
       "theme": "Legislação",
       "risk": "Alto",
       "date": "2026-12-11",
-      "source": "CBP — CSMS #70652318; 91 FR 69977",
-      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e",
+      "source": "CBP — CSMS 70652318, 70729636 e 70738275; 91 FR 69977",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376163",
       "section": "CBP / CSMS",
       "legal_basis": "91 FR 69977; EO 14411, Section 2; 19 CFR Parts 110, 111, 141, 142 e 171",
       "us_stage": "Regra final interina — orientação de implementação",
       "us_origin": "Todas as origens; conforme condição do importador",
       "us_product_scope": "Medida transversal — não restrita a produto",
       "us_rate": "Não aplicável",
-      "us_effective_date": "05/01/2027; avisos ACE até 05/05/2027",
-      "us_exclusions": "Flexibilidade temporária para brokers CTPAT certificados ou validados; prazo de aplicação a anunciar.",
+      "us_effective_date": "IFR 05/01/2027; fases anunciadas: 06/05/2027 e 06/07/2028",
+      "us_exclusions": "Plano anunciado: IOR estrangeiro certificado após pedido tempestivo pode declarar diretamente ou usar qualquer broker licenciado até 05/07/2028; enquanto não certificado deve usar broker certificado/validado. Broker certificado após pedido tempestivo pode atender IOR estrangeiro não certificado/validado até 05/07/2028; pedido isolado não basta. Excluídos suspensos, removidos ou inelegíveis. A partir de 06/07/2028 exige-se validação conforme IFR.",
       "htsus": "Não aplicável",
       "case_number": "USCBP-2026-1387",
       "csms_number": "70652318",
-      "status": "Vigência em 05/01/2027; implementação faseada",
-      "summary": "O CBP anunciou em 11/12 flexibilidade para a regra de importadores de registro estrangeiros publicada em 06/11. A declaração de condição de IOR americano ou estrangeiro será obrigatória a partir de 05/01/2027. Na fase inicial, o ACE emitirá avisos em vez de rejeições até 05/05/2027. Haverá flexibilidade temporária quanto à qualificação CTPAT dos despachantes. A regra base prevê conformidade plena dos brokers até 06/05/2027; o CBP ainda anunciará prazo para solicitação CTPAT elegível à exceção. CSMS 70729636 de 22/12: implantação técnica ACE CERT em 22/12/2026 e PROD em 05/01/2027; publicados CATAIR e dicionários de erros atualizados. Não altera os prazos de transição já registrados.",
-      "action": "Revisar a qualificação dos IORs, cadastro, campos de declaração no ACE e situação CTPAT dos brokers. Confirmar procedimentos e exceções com o despachante antes de 05/01; acompanhar orientações posteriores. Testar Entry Summary V114, Query V29, Error Dictionary V58 e Cargo Release V41.2 com o broker.",
+      "status": "IFR vigente a partir de 05/01/2027; fases adicionais anunciadas, TFR não confirmada",
+      "summary": "IFR publicada em 06/11/2026, efetiva em 05/01/2027. A ausência de declaração US/foreign IOR rejeita a entrada ACE desde 05/01. Segundo plano anunciado no CSMS 70738275 de 22/12, avisos até 05/05 e rejeição a partir de 06/05/2027 aplicam-se a duas falhas: IOR estrangeiro não certificado/validado usando broker não certificado/validado; broker não validado atuando como IOR de principal americano sem identificar cliente. Isenção limitada de validação CTPAT até 05/07/2028, condicionada a pedido até 31/01/2027 e certificação. CERT 22/12/2026 e PROD 05/01/2027 conforme CSMS 70729636. Publicação da TFR não confirmada.",
+      "action": "Validar declaração IOR e testar CATAIR Entry Summary V114, Query V29, Error Dictionary V58 e Cargo Release V41.2 antes de 05/01. Confirmar elegibilidade CTPAT de IOR e broker, protocolar até 31/01 quando aplicável e acompanhar publicação TFR.",
       "risk_reason": "Alto: novos requisitos podem comprometer o desembaraço se a qualificação ou declaração do IOR não estiver correta; exposição depende do modelo de importação.",
       "match_type": "Transversal — aplicabilidade condicionada ao IOR",
-      "verification_scope": "Comunicado e regra base conferidos; prazo da exceção CTPAT ainda não anunciado.",
+      "verification_scope": "IFR e CSMS 70738275 conferidos; publicação da TFR não confirmada.",
       "evidence": [
         {
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e",
@@ -922,6 +929,10 @@
         {
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373fa4",
           "location": "Corpo do CSMS 70729636"
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376163",
+          "location": "Corpo, Key Dates and Requirements"
         }
       ],
       "en": {
@@ -929,22 +940,26 @@
         "naladi": "Not applicable — US legal instrument tracking",
         "nandina": "Not applicable — US legal instrument tracking",
         "title": "CBP: phased implementation of new importer-of-record requirements",
-        "status": "Effective January 5, 2027; phased enforcement",
-        "summary": "On December 11 CBP announced transition flexibility for the November 6 foreign importer-of-record rule. From January 5, 2027 IORs must declare whether they qualify as US or foreign IORs. ACE will issue warnings rather than rejections through May 5, 2027 during phased enforcement. Temporary flexibility applies to broker CTPAT qualification. The underlying rule expects full broker compliance by May 6; CBP has yet to announce the qualifying CTPAT application cutoff. CSMS 70729636 of Dec 22: ACE technical deployment in CERT on Dec 22, 2026 and PROD on Jan 5, 2027; updated CATAIR and error dictionaries published. Previously recorded transition deadlines unchanged.",
-        "action": "Review IOR qualification, registrations, ACE declaration fields and brokers' CTPAT status. Confirm procedures and exceptions before January 5 and monitor further guidance. Test Entry Summary V114, Query V29, Error Dictionary V58 and Cargo Release V41.2 with the broker.",
+        "status": "IFR effective January 5, 2027; additional phases announced, TFR publication unconfirmed",
+        "summary": "IFR published November 6, 2026, effective January 5, 2027. Missing US/foreign IOR declaration causes ACE rejection from January 5. Under the plan announced in CSMS 70738275 on December 22, warnings through May 5 and rejection from May 6, 2027 apply to two failures: uncertified/unvalidated foreign IOR using an uncertified/unvalidated broker; unvalidated broker acting as IOR for a US principal without identifying the client. Limited CTPAT validation exemption through July 5, 2028 requires application by January 31, 2027 and certification. CERT December 22, 2026 and PROD January 5, 2027 per CSMS 70729636. TFR publication unconfirmed.",
+        "action": "Validate IOR declaration and test CATAIR Entry Summary V114, Query V29, Error Dictionary V58 and Cargo Release V41.2 before January 5. Confirm IOR and broker CTPAT eligibility, apply by January 31 where applicable and monitor TFR publication.",
         "risk_reason": "High: incorrect IOR qualification or declarations may disrupt clearance; exposure depends on the importing model.",
         "legal_basis": "91 FR 69977; EO 14411, Section 2; 19 CFR Parts 110, 111, 141, 142 and 171",
         "us_stage": "Interim final rule — implementation guidance",
         "us_origin": "All origins; subject to importer status",
         "us_product_scope": "Cross-cutting measure — not product-specific",
         "us_rate": "Not applicable",
-        "us_effective_date": "January 5, 2027; ACE warnings through May 5, 2027",
-        "us_exclusions": "Temporary flexibility for CTPAT-certified or validated brokers; application cutoff to be announced.",
+        "us_effective_date": "IFR January 5, 2027; announced phases May 6, 2027 and July 6, 2028",
+        "us_exclusions": "Announced plan: foreign IOR certified after timely application may self-file or use any licensed broker through July 5, 2028; until certified it must use a certified/validated broker. Broker certified after timely application may serve uncertified/unvalidated foreign IORs through July 5, 2028; application alone is insufficient. Suspended, removed or ineligible parties excluded. From July 6, 2028 validation is required under IFR.",
         "htsus": "Not applicable",
         "history": [
           {
             "date": "2026-12-28",
             "change": "CSMS 70729636 of Dec 22: ACE technical deployment in CERT on Dec 22, 2026 and PROD on Jan 5, 2027; updated CATAIR and error dictionaries published. Previously recorded transition deadlines unchanged."
+          },
+          {
+            "date": "2026-12-29",
+            "change": "CSMS 70738275 clarifies immediate rejection for missing IOR declaration, two validations subject to temporary warnings and January 31, 2027 CTPAT deadline. TFR announced, publication not confirmed."
           }
         ]
       }
@@ -1563,6 +1578,95 @@
         "naladi": "Not applicable — US legal instrument track",
         "nandina": "Not applicable — US legal instrument track"
       }
+    },
+    {
+      "reported_at": "2026-12-29",
+      "verified": true,
+      "ncm": [],
+      "history": [],
+      "hs": "Não aplicável — medida transversal",
+      "naladi": "Não aplicável — medida transversal",
+      "nandina": "Não aplicável — medida transversal",
+      "product_family": "Operações aduaneiras",
+      "product_name": "Medida transversal",
+      "theme": "Operações",
+      "match_type": "Transversal condicionado",
+      "id": "co-dian-155-2026-origen-indisponibilidad",
+      "country": "Colômbia",
+      "title": "DIAN: indisponibilidade preventiva do portal de certificados de origem",
+      "risk": "Alto",
+      "date": "2026-12-28",
+      "source": "DIAN — Comunicados 154 e 155",
+      "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-155-2026.aspx",
+      "status": "Indisponibilidade anunciada; restabelecimento não confirmado",
+      "summary": "Alerta de segurança em 27/12; manutenção preventiva e indisponibilidade anunciadas em 28/12. DIAN avalia alternativas; extração de dados não confirmada no comunicado 154. Exposição transversal a operações que dependem de certificados de origem, inclusive produtos da cadeia de pneus.",
+      "action": "Verificar emissão de certificados e alternativas oficiais antes de embarcar; não presumir prorrogação ou perda de preferência.",
+      "risk_reason": "Alto para operações dependentes de emissão imediata de certificado; possível atraso.",
+      "en": {
+        "title": "DIAN: preventive outage of certificate of origin portal",
+        "status": "Outage announced; restoration unconfirmed",
+        "summary": "Security alert on December 27; preventive maintenance and outage announced December 28. DIAN is evaluating alternatives; data extraction was not confirmed in notice 154. Cross-cutting exposure for shipments requiring origin certificates, including tire supply chain products.",
+        "action": "Check certificate issuance and official alternatives before shipment; do not assume deadline extensions or loss of preference.",
+        "risk_reason": "High for operations requiring immediate certificate issuance; possible delays.",
+        "product_family": "Customs operations",
+        "product_name": "Cross-cutting measure",
+        "naladi": "Not applicable — cross-cutting measure",
+        "nandina": "Not applicable — cross-cutting measure",
+        "history": []
+      }
+    },
+    {
+      "reported_at": "2026-12-29",
+      "verified": true,
+      "ncm": [],
+      "history": [],
+      "hs": "Não aplicável — trilha americana por instrumento legal",
+      "naladi": "Não aplicável — trilha americana por instrumento legal",
+      "nandina": "Não aplicável — trilha americana por instrumento legal",
+      "product_family": "Operações aduaneiras",
+      "product_name": "Medida transversal",
+      "theme": "Operações",
+      "match_type": "Transversal condicionado",
+      "id": "us-cbp-csms-70739585-pms-2027",
+      "country": "Estados Unidos",
+      "title": "CBP: calendário PMS 2027",
+      "risk": "Médio",
+      "date": "2026-12-22",
+      "source": "CBP — CSMS 70739585 e anexo",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376681",
+      "status": "Calendário publicado para 2027",
+      "summary": "Calendário para participantes aprovados no PMS, com colunas de 11º e 15º dia útil. Janeiro: 19 e 25/01/2027. Não altera tarifas nem estabelece prazo universal.",
+      "action": "Conciliar calendário integral com broker e financeiro: https://content.govdelivery.com/attachments/USDHSCBP/2026/12/22/file_attachments/3907506/periodic_monthly_statements_due_dates_for_2027.pdf",
+      "risk_reason": "Médio: risco de atraso de pagamento para participantes PMS.",
+      "section": "CBP / CSMS",
+      "legal_basis": "CSMS 70739585 — calendário PMS",
+      "us_stage": "Orientação operacional",
+      "us_origin": "Não aplicável",
+      "us_product_scope": "Medida transversal — participantes PMS aprovados",
+      "us_rate": "Não aplicável",
+      "us_effective_date": "2027",
+      "us_exclusions": "Não aplicável a não participantes",
+      "htsus": [],
+      "en": {
+        "title": "CBP: 2027 PMS calendar",
+        "status": "2027 calendar published",
+        "summary": "Calendar for approved PMS participants with 11th and 15th workday columns. January: January 19 and 25, 2027. No tariff change or universal deadline.",
+        "action": "Reconcile full calendar with broker and finance: https://content.govdelivery.com/attachments/USDHSCBP/2026/12/22/file_attachments/3907506/periodic_monthly_statements_due_dates_for_2027.pdf",
+        "risk_reason": "Medium: late payment risk for PMS participants.",
+        "section": "CBP / CSMS",
+        "legal_basis": "CSMS 70739585 — PMS calendar",
+        "us_stage": "Operational guidance",
+        "us_origin": "Not applicable",
+        "us_product_scope": "Cross-cutting measure — approved PMS participants",
+        "us_rate": "Not applicable",
+        "us_effective_date": "2027",
+        "us_exclusions": "Not applicable to nonparticipants",
+        "product_family": "Customs operations",
+        "product_name": "Cross-cutting measure",
+        "naladi": "Not applicable — US legal instrument tracking",
+        "nandina": "Not applicable — US legal instrument tracking",
+        "history": []
+      }
     }
   ],
   "runs": [
@@ -2049,6 +2153,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted Dec 22–28 searches across five markets; CSMS 70729636 updates IOR implementation; CSMS 70739585 announces 2027 PMS calendar (attachment not checked). DIAN maintenance reconfirmed, already corrected; RFB text unreadable and Gazette inaccessible this run, previous revision retained. Original spreadsheet, GECEX annexes, 652 pairs, remaining backlog and full indexes not audited. Checkpoints unchanged. Pages inaccessible before commit."
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 2,
+      "updated_events": 1,
+      "notes": "Buscas dirigidas nos cinco mercados, 23–29/12 e pendências de 22/12. DIAN 155 e PMS 2027 confirmados; revisão IOR CSMS 70738275. TFR não confirmada. Índices, anexos GECEX, Excel e 652 pares não auditados integralmente; demais pendências abertas. Checkpoints não avançados. Pages inacessível na consulta.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted searches in five markets, Dec 23–29 and Dec 22 backlog. DIAN 155 and 2027 PMS confirmed; IOR CSMS 70738275 revised. TFR unconfirmed. Indexes, GECEX annexes, spreadsheet and 652 pairs not fully audited; remaining backlog open. Checkpoints unchanged. Pages inaccessible during check."
       }
     }
   ],
