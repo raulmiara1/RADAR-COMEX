@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -1667,6 +1667,41 @@
         "nandina": "Not applicable — US legal instrument tracking",
         "history": []
       }
+    },
+    {
+      "id": "mx-sat-rgce-2027-5809155",
+      "country": "México",
+      "theme": "Compliance aduaneiro",
+      "risk": "Médio",
+      "date": "2026-12-29",
+      "reported_at": "2026-12-30",
+      "ncm": [],
+      "hs": "Não aplicável — transversal",
+      "source": "DOF / SAT",
+      "url": "https://sidof.segob.gob.mx/notas/5809155",
+      "verified": true,
+      "history": [],
+      "title": "México: RGCE 2027 e atualização de multas aduaneiras",
+      "status": "Publicado em 29/12/2026; atualização de multas vigente em 01/01/2027",
+      "summary": "DOF publicou as RGCE 2027 e anexos 13 (multas e valores) e 22 (preenchimento do pedimento). Regra 1.1.6, inciso XIII, confirma atualização de valores a partir de 01/01/2027. Alcance transversal para operações de importação de insumos, equipamentos e pneus; sem alteração tarifária específica comprovada. Comparação integral das regras pendente.",
+      "action": "Revisar procedimentos e parametrização do pedimento com agente aduaneiro e conferir valores de multas aplicáveis antes de janeiro.",
+      "risk_reason": "Risco de sanções e erros declaratórios na transição anual.",
+      "product_family": "Medida transversal",
+      "product_name": "Operações aduaneiras",
+      "naladi": "Não aplicável à medida transversal",
+      "nandina": "Não aplicável",
+      "en": {
+        "title": "Mexico: 2027 RGCE and updated customs penalties",
+        "status": "Published December 29, 2026; updated penalties effective January 1, 2027",
+        "summary": "DOF published the 2027 RGCE and annexes 13 (penalties and amounts) and 22 (customs declaration instructions). Rule 1.1.6 XIII confirms updated amounts effective January 1, 2027. Cross-cutting relevance to imports of inputs, equipment and tires; no specific tariff change established. Full comparison of rules pending.",
+        "action": "Review declaration procedures and system settings with the customs broker and check applicable penalties before January.",
+        "risk_reason": "Risk of penalties and declaration errors during the annual transition.",
+        "product_family": "Cross-cutting measure",
+        "product_name": "Customs operations",
+        "naladi": "Not applicable to cross-cutting measure",
+        "nandina": "Not applicable",
+        "history": []
+      }
     }
   ],
   "runs": [
@@ -2171,6 +2206,24 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted searches in five markets, Dec 23–29 and Dec 22 backlog. DIAN 155 and 2027 PMS confirmed; IOR CSMS 70738275 revised. TFR unconfirmed. Indexes, GECEX annexes, spreadsheet and 652 pairs not fully audited; remaining backlog open. Checkpoints unchanged. Pages inaccessible during check."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
+        "Estados Unidos"
+      ],
+      "new_events": 1,
+      "updated_events": 0,
+      "notes": "Buscas dirigidas 24–30/12; RGCE 2027 e anexos 13/22 localizados, regra 1.1.6 XIII confirmada. SENAE 136 reconfirmado quanto ao aviso, manual integral pendente. DIAN 155 e Siscomex 027 já registrados. CBP CSMS 70770148: incidência específica em pneus não verificada. Excel, índices, anexos e 652 pares não auditados integralmente; checkpoints mantidos. Pages inacessível.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Targeted searches Dec 24–30; 2027 RGCE and annexes 13/22 located, rule 1.1.6 XIII confirmed. SENAE 136 notice reconfirmed, full manual pending. DIAN 155 and Siscomex 027 already recorded. CBP CSMS 70770148: specific tire applicability unverified. Spreadsheet, indexes, annexes and 652 pairs not fully audited; checkpoints unchanged. Pages inaccessible."
       }
     }
   ],
