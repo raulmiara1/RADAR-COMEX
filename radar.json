@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2027-01-02",
   "events": [
     {
       "id": "br-gecex-243-carbon",
@@ -891,6 +891,13 @@
           "en": {
             "change": "CSMS 70738275 clarifies immediate rejection for missing IOR declaration, two validations subject to temporary warnings and January 31, 2027 CTPAT deadline. TFR announced, publication not confirmed."
           }
+        },
+        {
+          "date": "2027-01-02",
+          "change": "CSMS 70789752 de 31/12 anuncia extensão do prazo CTPAT para 01/03/2027 às 23h59 ET; certificação permanece necessária. TFR não confirmada.",
+          "en": {
+            "change": "December 31 CSMS 70789752 announces extension of CTPAT application deadline to March 1, 2027 at 11:59 pm ET; certification remains required. TFR unconfirmed."
+          }
         }
       ],
       "id": "us-cbp-csms-70652318-foreign-ior-2026",
@@ -898,8 +905,8 @@
       "theme": "Legislação",
       "risk": "Alto",
       "date": "2026-12-11",
-      "source": "CBP — CSMS 70652318, 70729636 e 70738275; 91 FR 69977",
-      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376163",
+      "source": "CBP — CSMS 70652318, 70729636 e 70738275; 91 FR 69977; CSMS 70789752",
+      "url": "https://content.govdelivery.com/bulletins/gd/USDHSCBP-4382a78?wgt_ref=USDHSCBP_WIDGET_2",
       "section": "CBP / CSMS",
       "legal_basis": "91 FR 69977; EO 14411, Section 2; 19 CFR Parts 110, 111, 141, 142 e 171",
       "us_stage": "Regra final interina — orientação de implementação",
@@ -907,16 +914,16 @@
       "us_product_scope": "Medida transversal — não restrita a produto",
       "us_rate": "Não aplicável",
       "us_effective_date": "IFR 05/01/2027; fases anunciadas: 06/05/2027 e 06/07/2028",
-      "us_exclusions": "Plano anunciado: IOR estrangeiro certificado após pedido tempestivo pode declarar diretamente ou usar qualquer broker licenciado até 05/07/2028; enquanto não certificado deve usar broker certificado/validado. Broker certificado após pedido tempestivo pode atender IOR estrangeiro não certificado/validado até 05/07/2028; pedido isolado não basta. Excluídos suspensos, removidos ou inelegíveis. A partir de 06/07/2028 exige-se validação conforme IFR.",
+      "us_exclusions": "Plano anunciado: IOR estrangeiro certificado após pedido tempestivo pode declarar diretamente ou usar qualquer broker licenciado até 05/07/2028; enquanto não certificado deve usar broker certificado/validado. Broker certificado após pedido tempestivo pode atender IOR estrangeiro não certificado/validado até 05/07/2028; pedido isolado não basta. Excluídos suspensos, removidos ou inelegíveis. A partir de 06/07/2028 exige-se validação conforme IFR. Prazo anunciado para pedido: 01/03/2027, 23h59 ET; certificação obrigatória.",
       "htsus": "Não aplicável",
       "case_number": "USCBP-2026-1387",
       "csms_number": "70652318",
       "status": "IFR vigente a partir de 05/01/2027; fases adicionais anunciadas, TFR não confirmada",
-      "summary": "IFR publicada em 06/11/2026, efetiva em 05/01/2027. A ausência de declaração US/foreign IOR rejeita a entrada ACE desde 05/01. Segundo plano anunciado no CSMS 70738275 de 22/12, avisos até 05/05 e rejeição a partir de 06/05/2027 aplicam-se a duas falhas: IOR estrangeiro não certificado/validado usando broker não certificado/validado; broker não validado atuando como IOR de principal americano sem identificar cliente. Isenção limitada de validação CTPAT até 05/07/2028, condicionada a pedido até 31/01/2027 e certificação. CERT 22/12/2026 e PROD 05/01/2027 conforme CSMS 70729636. Publicação da TFR não confirmada.",
-      "action": "Validar declaração IOR e testar CATAIR Entry Summary V114, Query V29, Error Dictionary V58 e Cargo Release V41.2 antes de 05/01. Confirmar elegibilidade CTPAT de IOR e broker, protocolar até 31/01 quando aplicável e acompanhar publicação TFR.",
+      "summary": "IFR publicada em 06/11/2026, efetiva em 05/01/2027. A ausência de declaração US/foreign IOR rejeita a entrada ACE desde 05/01. Segundo plano anunciado no CSMS 70738275 de 22/12, avisos até 05/05 e rejeição a partir de 06/05/2027 aplicam-se a duas falhas: IOR estrangeiro não certificado/validado usando broker não certificado/validado; broker não validado atuando como IOR de principal americano sem identificar cliente. Isenção limitada de validação CTPAT até 05/07/2028, condicionada a pedido até 01/03/2027, 23h59 ET, conforme extensão anunciada no CSMS 70789752 de 31/12 e certificação. CERT 22/12/2026 e PROD 05/01/2027 conforme CSMS 70729636. Publicação da TFR não confirmada.",
+      "action": "Validar declaração IOR e testar CATAIR Entry Summary V114, Query V29, Error Dictionary V58 e Cargo Release V41.2 antes de 05/01. Confirmar elegibilidade CTPAT de IOR e broker, protocolar até 01/03/2027, 23h59 ET (prazo anunciado) quando aplicável e acompanhar publicação TFR.",
       "risk_reason": "Alto: novos requisitos podem comprometer o desembaraço se a qualificação ou declaração do IOR não estiver correta; exposição depende do modelo de importação.",
       "match_type": "Transversal — aplicabilidade condicionada ao IOR",
-      "verification_scope": "IFR e CSMS 70738275 conferidos; publicação da TFR não confirmada.",
+      "verification_scope": "IFR e CSMS 70738275 conferidos; publicação da TFR não confirmada. CSMS 70789752 conferido; TFR não localizada na busca dirigida.",
       "evidence": [
         {
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e",
@@ -933,6 +940,10 @@
         {
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376163",
           "location": "Corpo, Key Dates and Requirements"
+        },
+        {
+          "url": "https://content.govdelivery.com/bulletins/gd/USDHSCBP-4382a78?wgt_ref=USDHSCBP_WIDGET_2",
+          "location": "UPDATE e CLARIFICATION"
         }
       ],
       "en": {
@@ -941,8 +952,8 @@
         "nandina": "Not applicable — US legal instrument tracking",
         "title": "CBP: phased implementation of new importer-of-record requirements",
         "status": "IFR effective January 5, 2027; additional phases announced, TFR publication unconfirmed",
-        "summary": "IFR published November 6, 2026, effective January 5, 2027. Missing US/foreign IOR declaration causes ACE rejection from January 5. Under the plan announced in CSMS 70738275 on December 22, warnings through May 5 and rejection from May 6, 2027 apply to two failures: uncertified/unvalidated foreign IOR using an uncertified/unvalidated broker; unvalidated broker acting as IOR for a US principal without identifying the client. Limited CTPAT validation exemption through July 5, 2028 requires application by January 31, 2027 and certification. CERT December 22, 2026 and PROD January 5, 2027 per CSMS 70729636. TFR publication unconfirmed.",
-        "action": "Validate IOR declaration and test CATAIR Entry Summary V114, Query V29, Error Dictionary V58 and Cargo Release V41.2 before January 5. Confirm IOR and broker CTPAT eligibility, apply by January 31 where applicable and monitor TFR publication.",
+        "summary": "IFR published November 6, 2026, effective January 5, 2027. Missing US/foreign IOR declaration causes ACE rejection from January 5. Under the plan announced in CSMS 70738275 on December 22, warnings through May 5 and rejection from May 6, 2027 apply to two failures: uncertified/unvalidated foreign IOR using an uncertified/unvalidated broker; unvalidated broker acting as IOR for a US principal without identifying the client. Limited CTPAT validation exemption through July 5, 2028 requires application by March 1, 2027, 11:59 pm ET, under the extension announced in CSMS 70789752 on December 31 and certification. CERT December 22, 2026 and PROD January 5, 2027 per CSMS 70729636. TFR publication unconfirmed.",
+        "action": "Validate IOR declaration and test CATAIR Entry Summary V114, Query V29, Error Dictionary V58 and Cargo Release V41.2 before January 5. Confirm IOR and broker CTPAT eligibility, apply by March 1, 2027, 11:59 pm ET (announced deadline) where applicable and monitor TFR publication.",
         "risk_reason": "High: incorrect IOR qualification or declarations may disrupt clearance; exposure depends on the importing model.",
         "legal_basis": "91 FR 69977; EO 14411, Section 2; 19 CFR Parts 110, 111, 141, 142 and 171",
         "us_stage": "Interim final rule — implementation guidance",
@@ -950,7 +961,7 @@
         "us_product_scope": "Cross-cutting measure — not product-specific",
         "us_rate": "Not applicable",
         "us_effective_date": "IFR January 5, 2027; announced phases May 6, 2027 and July 6, 2028",
-        "us_exclusions": "Announced plan: foreign IOR certified after timely application may self-file or use any licensed broker through July 5, 2028; until certified it must use a certified/validated broker. Broker certified after timely application may serve uncertified/unvalidated foreign IORs through July 5, 2028; application alone is insufficient. Suspended, removed or ineligible parties excluded. From July 6, 2028 validation is required under IFR.",
+        "us_exclusions": "Announced plan: foreign IOR certified after timely application may self-file or use any licensed broker through July 5, 2028; until certified it must use a certified/validated broker. Broker certified after timely application may serve uncertified/unvalidated foreign IORs through July 5, 2028; application alone is insufficient. Suspended, removed or ineligible parties excluded. From July 6, 2028 validation is required under IFR. Announced application deadline: March 1, 2027, 11:59 pm ET; certification required.",
         "htsus": "Not applicable",
         "history": [
           {
@@ -960,6 +971,10 @@
           {
             "date": "2026-12-29",
             "change": "CSMS 70738275 clarifies immediate rejection for missing IOR declaration, two validations subject to temporary warnings and January 31, 2027 CTPAT deadline. TFR announced, publication not confirmed."
+          },
+          {
+            "date": "2027-01-02",
+            "change": "December 31 CSMS 70789752 announces extension of CTPAT application deadline to March 1, 2027 at 11:59 pm ET; certification remains required. TFR unconfirmed."
           }
         ]
       }
@@ -1702,6 +1717,75 @@
         "nandina": "Not applicable",
         "history": []
       }
+    },
+    {
+      "id": "us-ustr-section301-nicaragua-99038901",
+      "country": "Estados Unidos",
+      "title": "Section 301: adicional de 10% sobre produtos da Nicarágua não elegíveis ao CAFTA-DR",
+      "theme": "Tarifas",
+      "risk": "Médio",
+      "date": "2026-12-28",
+      "reported_at": "2027-01-02",
+      "status": "Vigente desde 01/01/2027",
+      "ncm": [],
+      "hs": "Não aplicável — trilha americana por instrumento legal",
+      "naladi": "Não aplicável — trilha americana por instrumento legal",
+      "nandina": "Não aplicável — trilha americana por instrumento legal",
+      "source": "CBP CSMS 70770148; USTR 90 FR 60850–60851",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437dde4",
+      "summary": "Adicional de 10% sobre produtos originários da Nicarágua sujeitos à coluna 1-general, desde 01/01/2027 00h01 ET; 15% previsto em 01/01/2028. Não é tarifa exclusiva de pneus. Ato-base de 29/12/2025; edição consolidada HTSUS e cumulação superveniente não conferidas.",
+      "action": "Verificar origem, preferência CAFTA-DR (SPI P/P+), capítulo 98, FTZ e cumulação vigente com broker antes da entrada.",
+      "risk_reason": "Médio: custo adicional condicionado à origem e preferência; exposição da empresa não comprovada.",
+      "verified": true,
+      "history": [],
+      "product_family": "Medida transversal",
+      "product_name": "Mercadorias originárias da Nicarágua",
+      "section": "Section 301",
+      "legal_basis": "Trade Act of 1974; 90 FR 60850–60851, Annex, U.S. note 29",
+      "us_stage": "Medida efetiva",
+      "us_origin": "Nicarágua",
+      "us_product_scope": "Medida transversal condicionada à origem, coluna 1-general e entrada para consumo",
+      "us_rate": "10% ad valorem adicional; 15% previsto em 2028",
+      "us_effective_date": "2027-01-01 00:01 ET",
+      "us_exclusions": "CAFTA-DR; capítulo 98 salvo 9802.00.40/.50/.60 e 9802.00.80, com bases de valor específicas. FTZ: status estrangeiro privilegiado conforme condições do ato.",
+      "htsus": [
+        "9903.89.01"
+      ],
+      "match_type": "Transversal condicionado",
+      "verification_scope": "Ato-base e orientação CBP conferidos; HTSUS consolidado não conferido.",
+      "evidence": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23892.pdf#page=2",
+          "location": "60851, Annex A–C"
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/437dde4",
+          "location": "Guidance, CAFTA-DR, FTZ, Chapter 98"
+        }
+      ],
+      "en": {
+        "title": "Section 301: 10% additional duty on Nicaraguan goods not eligible for CAFTA-DR",
+        "status": "Effective January 1, 2027",
+        "summary": "Additional 10% duty on products of Nicaragua subject to column 1-general from January 1, 2027 at 12:01 am ET; 15% scheduled for January 1, 2028. Not tire-specific. Underlying notice dated December 29, 2025; consolidated HTSUS and subsequent duty stacking not checked.",
+        "action": "Check origin, CAFTA-DR preference (SPI P/P+), Chapter 98, FTZ and current duty stacking with broker before entry.",
+        "risk_reason": "Medium: additional cost depends on origin and preference; company exposure not established.",
+        "history": [],
+        "hs": "Not applicable — US legal instrument tracking",
+        "naladi": "Not applicable — US legal instrument tracking",
+        "nandina": "Not applicable — US legal instrument tracking",
+        "product_family": "Cross-cutting measure",
+        "product_name": "Goods of Nicaragua",
+        "legal_basis": "Trade Act of 1974; 90 FR 60850–60851, Annex, U.S. note 29",
+        "us_stage": "Effective measure",
+        "us_origin": "Nicaragua",
+        "us_product_scope": "Cross-cutting measure conditional on origin, column 1-general and entry for consumption",
+        "us_rate": "10% additional ad valorem; 15% scheduled in 2028",
+        "us_effective_date": "2027-01-01 00:01 ET",
+        "us_exclusions": "CAFTA-DR; Chapter 98 except 9802.00.40/.50/.60 and 9802.00.80, with specific valuation bases. FTZ: privileged foreign status subject to the notice.",
+        "htsus": [
+          "9903.89.01"
+        ]
+      }
     }
   ],
   "runs": [
@@ -2224,6 +2308,20 @@
       "en": {
         "status": "Partial research",
         "notes": "Targeted searches Dec 24–30; 2027 RGCE and annexes 13/22 located, rule 1.1.6 XIII confirmed. SENAE 136 notice reconfirmed, full manual pending. DIAN 155 and Siscomex 027 already recorded. CBP CSMS 70770148: specific tire applicability unverified. Spreadsheet, indexes, annexes and 652 pairs not fully audited; checkpoints unchanged. Pages inaccessible."
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "status": "Pesquisa parcial",
+      "countries_checked": [
+        "Estados Unidos"
+      ],
+      "new_events": 1,
+      "updated_events": 1,
+      "notes": "Recuperação prioritária: CBP 70770148, 70789752 e USTR 90 FR 60850–60851 conferidos; TFR e HTSUS consolidado pendentes. Demais mercados e anexos não auditados nesta etapa; checkpoints mantidos.",
+      "en": {
+        "status": "Partial research",
+        "notes": "Priority recovery: CBP 70770148, 70789752 and USTR 90 FR 60850–60851 checked; TFR and consolidated HTSUS pending. Other markets and annexes not audited at this stage; checkpoints unchanged."
       }
     }
   ],
