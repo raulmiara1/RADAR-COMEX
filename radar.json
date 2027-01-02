@@ -2314,14 +2314,18 @@
       "date": "2027-01-02",
       "status": "Pesquisa parcial",
       "countries_checked": [
+        "Brasil",
+        "Equador",
+        "Colômbia",
+        "México",
         "Estados Unidos"
       ],
       "new_events": 1,
       "updated_events": 1,
-      "notes": "Recuperação prioritária: CBP 70770148, 70789752 e USTR 90 FR 60850–60851 conferidos; TFR e HTSUS consolidado pendentes. Demais mercados e anexos não auditados nesta etapa; checkpoints mantidos.",
+      "notes": "Recuperação prioritária: CBP 70770148, 70789752 e USTR 90 FR 60850–60851 conferidos; TFR e HTSUS consolidado pendentes. Demais mercados e anexos não auditados nesta etapa; checkpoints mantidos. Buscas dirigidas adicionais: MDIC/GECEX e Siscomex (027 já registrado), SENAE 140 (SERCOP, nexo industrial não demonstrado), DIAN 157 (remessas de baixo valor, nexo pendente), DOF (sem ato novo validado). Pages e JSON servido inacessíveis à ferramenta. Sem auditoria integral.",
       "en": {
         "status": "Partial research",
-        "notes": "Priority recovery: CBP 70770148, 70789752 and USTR 90 FR 60850–60851 checked; TFR and consolidated HTSUS pending. Other markets and annexes not audited at this stage; checkpoints unchanged."
+        "notes": "Priority recovery: CBP 70770148, 70789752 and USTR 90 FR 60850–60851 checked; TFR and consolidated HTSUS pending. Other markets and annexes not audited at this stage; checkpoints unchanged. Additional targeted searches: MDIC/GECEX and Siscomex (027 already recorded), SENAE 140 (SERCOP, industrial nexus not established), DIAN 157 (low-value shipments, nexus pending), DOF (no new validated act). Pages and served JSON inaccessible to the tool. No full audit."
       }
     }
   ],
